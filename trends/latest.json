@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-28T08:56:11.072164Z",
+  "generated_at": "2026-11-29T08:49:46.333084Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -66,7 +66,7 @@
           "published_at": "2026-11-02"
         }
       ],
-      "researched_at": "2026-11-28T08:55:49.315953Z",
+      "researched_at": "2026-11-29T08:49:14.342977Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -139,7 +139,7 @@
           "published_at": "2026-11-06"
         }
       ],
-      "researched_at": "2026-11-28T08:55:59.106372Z",
+      "researched_at": "2026-11-29T08:49:24.906039Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -212,7 +212,7 @@
           "published_at": "2026-11-16"
         }
       ],
-      "researched_at": "2026-11-28T08:56:02.514123Z",
+      "researched_at": "2026-11-29T08:49:33.918004Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -249,7 +249,7 @@
           "published_at": "2026-11-10"
         }
       ],
-      "researched_at": "2026-11-28T08:56:03.847908Z",
+      "researched_at": "2026-11-29T08:49:35.250991Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -291,7 +291,7 @@
           "published_at": "2026-11-17"
         }
       ],
-      "researched_at": "2026-11-28T08:56:05.646564Z",
+      "researched_at": "2026-11-29T08:49:37.777430Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -322,6 +322,12 @@
           "published_at": "2026-11-06"
         },
         {
+          "title": "Show HN: A Blender-style 3D editor that runs in the browser",
+          "url": "https://www.3d-editor.com",
+          "source": "hackernews",
+          "published_at": "2026-11-28"
+        },
+        {
           "title": "Blender 5.3 released with Gaussian Splat support",
           "url": "https://www.blender.org/download/releases/5-3/",
           "source": "hackernews",
@@ -340,7 +346,7 @@
           "published_at": "2026-11-09"
         }
       ],
-      "researched_at": "2026-11-28T08:56:09.058920Z",
+      "researched_at": "2026-11-29T08:49:44.805323Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -357,8 +363,8 @@
       "title": "Game Development Tools",
       "category": "tools",
       "summary": "Indie Game Development with AI",
-      "momentum": "new-this-week",
-      "velocity_score": 523.97,
+      "momentum": null,
+      "velocity_score": null,
       "source_count": 1,
       "sources": [
         "hackernews"
@@ -371,13 +377,13 @@
           "published_at": "2026-11-09"
         },
         {
-          "title": "bouncemarket a live prediction market game",
-          "url": "https://bouncemarket.minhanhday.com/",
-          "source": "discovery",
-          "published_at": null
+          "title": "Tiny Hat – Linux distro for retro game development",
+          "url": "https://roboticoverlords.org/tinyhat/",
+          "source": "hackernews",
+          "published_at": "2026-11-27"
         }
       ],
-      "researched_at": "2026-11-28T08:56:11.035877Z",
+      "researched_at": "2026-11-29T08:49:46.304156Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -387,6 +393,32 @@
         "hackernews": "ok",
         "reddit": "auth-failed"
       }
+    },
+    {
+      "id": "discovery-postman-silently-auto-installs-ai-api",
+      "title": "Postman silently auto-installs AI API",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 2,033 native interactions. Postman silently auto-installs AI plugins and attempts to share all API data",
+      "momentum": "building",
+      "velocity_score": 391.25,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Postman silently auto-installs AI API",
+          "url": "https://github.com/postmanlabs/postman-app-support/issues/14370",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-11-29T08:49:46.333084Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
     },
     {
       "id": "discovery-ai-made-self-hosting-fun-again",
@@ -545,32 +577,6 @@
       "research_status": {}
     },
     {
-      "id": "discovery-postman-silently-auto-installs-ai-api",
-      "title": "Postman silently auto-installs AI API",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 2,033 native interactions. Postman silently auto-installs AI plugins and attempts to share all API data",
-      "momentum": "building",
-      "velocity_score": 443.64,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Postman silently auto-installs AI API",
-          "url": "https://github.com/postmanlabs/postman-app-support/issues/14370",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-11-23T09:09:42.793081Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
-    },
-    {
       "id": "discovery-llm",
       "title": "LLM",
       "category": "game",
@@ -606,7 +612,7 @@
     "x": "skipped-unconfigured"
   },
   "warnings": [
-    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: blamed the model all week it).",
+    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: AI agents actually).",
     "Discovery không có chủ đề vượt ngưỡng.",
     "Giữ chủ đề cũ AI made self-hosting fun again do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ AI talks do lần chạy này thiếu dữ liệu.",
@@ -614,7 +620,6 @@
     "Giữ chủ đề cũ GLM-5.4 Toward do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ LLM do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Perplexity and Intelligence do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ Postman silently auto-installs AI API do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ York Times Photoshop AI features do lần chạy này thiếu dữ liệu.",
     "Nguồn suy giảm: grounding=unreachable, reddit=auth-failed."
   ],
