@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-29T08:49:46.333084Z",
+  "generated_at": "2026-11-30T09:54:10.326140Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -30,16 +30,22 @@
           "published_at": "2026-11-26"
         },
         {
-          "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
-          "url": "https://signal.org/blog/protecting-your-privacy/",
-          "source": "hackernews",
-          "published_at": "2026-11-20"
-        },
-        {
           "title": "AI agents ask better questions than KPMG accountants in audit trial",
           "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
           "source": "hackernews",
           "published_at": "2026-11-18"
+        },
+        {
+          "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+          "url": "https://pequalnp.com/pnp",
+          "source": "hackernews",
+          "published_at": "2026-11-29"
+        },
+        {
+          "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
+          "url": "https://signal.org/blog/protecting-your-privacy/",
+          "source": "hackernews",
+          "published_at": "2026-11-20"
         },
         {
           "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
@@ -58,15 +64,9 @@
           "url": "https://www.pandex.io",
           "source": "hackernews",
           "published_at": "2026-11-21"
-        },
-        {
-          "title": "Basically no one is using AI agents for their DoorDash orders",
-          "url": "https://arstechnica.com/ai/2026/10/doordash-says-outside-ai-agents-have-only-led-to-hundreds-of-orders-so-far/",
-          "source": "hackernews",
-          "published_at": "2026-11-02"
         }
       ],
-      "researched_at": "2026-11-29T08:49:14.342977Z",
+      "researched_at": "2026-11-30T09:53:46.708723Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -127,19 +127,19 @@
           "published_at": "2026-11-16"
         },
         {
-          "title": "Ask HN: Are you putting off hardware upgrades because of AI coding tools?",
-          "url": "https://news.ycombinator.com/item?id=50307060",
-          "source": "hackernews",
-          "published_at": "2026-10-30"
-        },
-        {
           "title": "AI coding agent setups from 663 Hacker News comments",
           "url": "https://theainewsreport.com/2026-11-06-hn-agentic-setups-counted.html",
           "source": "hackernews",
           "published_at": "2026-11-06"
+        },
+        {
+          "title": "Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents",
+          "url": "https://github.com/HarsH-1877/Dev-Mem",
+          "source": "hackernews",
+          "published_at": "2026-11-26"
         }
       ],
-      "researched_at": "2026-11-29T08:49:24.906039Z",
+      "researched_at": "2026-11-30T09:53:57.298223Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -212,7 +212,7 @@
           "published_at": "2026-11-16"
         }
       ],
-      "researched_at": "2026-11-29T08:49:33.918004Z",
+      "researched_at": "2026-11-30T09:54:01.596826Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -249,7 +249,7 @@
           "published_at": "2026-11-10"
         }
       ],
-      "researched_at": "2026-11-29T08:49:35.250991Z",
+      "researched_at": "2026-11-30T09:54:03.158467Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -291,7 +291,7 @@
           "published_at": "2026-11-17"
         }
       ],
-      "researched_at": "2026-11-29T08:49:37.777430Z",
+      "researched_at": "2026-11-30T09:54:05.189275Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -346,7 +346,7 @@
           "published_at": "2026-11-09"
         }
       ],
-      "researched_at": "2026-11-29T08:49:44.805323Z",
+      "researched_at": "2026-11-30T09:54:08.513676Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -363,8 +363,8 @@
       "title": "Game Development Tools",
       "category": "tools",
       "summary": "Indie Game Development with AI",
-      "momentum": null,
-      "velocity_score": null,
+      "momentum": "new-this-week",
+      "velocity_score": 277.89,
       "source_count": 1,
       "sources": [
         "hackernews"
@@ -381,9 +381,15 @@
           "url": "https://roboticoverlords.org/tinyhat/",
           "source": "hackernews",
           "published_at": "2026-11-27"
+        },
+        {
+          "title": "Self-hosted software development factory",
+          "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+          "source": "discovery",
+          "published_at": null
         }
       ],
-      "researched_at": "2026-11-29T08:49:46.304156Z",
+      "researched_at": "2026-11-30T09:54:10.296674Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -400,7 +406,7 @@
       "category": "ai",
       "summary": "1 listing item on hackernews generated 2,033 native interactions. Postman silently auto-installs AI plugins and attempts to share all API data",
       "momentum": "building",
-      "velocity_score": 391.25,
+      "velocity_score": 384.2,
       "source_count": 1,
       "sources": [
         "hackernews"
@@ -413,7 +419,33 @@
           "published_at": null
         }
       ],
-      "researched_at": "2026-11-29T08:49:46.333084Z",
+      "researched_at": "2026-11-30T09:54:10.326140Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-york-ban-ai-chatbot-toys",
+      "title": "York Ban AI Chatbot Toys",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 261 native interactions. New York Ban AI Chatbot Toys for 5 Years",
+      "momentum": "new-this-week",
+      "velocity_score": 147.97,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "York Ban AI Chatbot Toys",
+          "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-11-30T09:54:10.326140Z",
       "coverage": "discovery",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -523,84 +555,6 @@
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI coding",
       "research_status": {}
-    },
-    {
-      "id": "discovery-perplexity-and-intelligence",
-      "title": "Perplexity and Intelligence",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 970 native interactions. Perplexity and Intelligence",
-      "momentum": "new-this-week",
-      "velocity_score": 1028.84,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Perplexity and Intelligence",
-          "url": "https://openai.com/index/perplexity-and-intelligence/",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-11-23T09:09:42.793081Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-beginner-guide-local-ai-inkling-qwen",
-      "title": "Beginner Guide Local AI Inkling Qwen",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 680 native interactions. A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "momentum": "new-this-week",
-      "velocity_score": 721.25,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Beginner Guide Local AI Inkling Qwen",
-          "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-11-23T09:09:42.793081Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-llm",
-      "title": "LLM",
-      "category": "game",
-      "summary": "1 listing item on hackernews generated 389 native interactions. Show HN: I built a game where you are an LLM's subagent",
-      "momentum": "new-this-week",
-      "velocity_score": 412.6,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "LLM",
-          "url": "https://github.com/gulivan/worker755",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-11-23T09:09:42.793081Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "game development",
-      "research_status": {}
     }
   ],
   "source_status": {
@@ -612,14 +566,11 @@
     "x": "skipped-unconfigured"
   },
   "warnings": [
-    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: AI agents actually).",
+    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: i developed something for my gf).",
     "Discovery không có chủ đề vượt ngưỡng.",
     "Giữ chủ đề cũ AI made self-hosting fun again do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ AI talks do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ Beginner Guide Local AI Inkling Qwen do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ GLM-5.4 Toward do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ LLM do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ Perplexity and Intelligence do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ York Times Photoshop AI features do lần chạy này thiếu dữ liệu.",
     "Nguồn suy giảm: grounding=unreachable, reddit=auth-failed."
   ],
