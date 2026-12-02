@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T17:26:39.463367Z",
+  "generated_at": "2026-12-02T22:46:12.973410Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -66,7 +66,7 @@
           "published_at": "2026-11-21"
         }
       ],
-      "researched_at": "2026-12-01T17:26:02.355704Z",
+      "researched_at": "2026-12-02T22:45:50.871230Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -139,7 +139,7 @@
           "published_at": "2026-11-26"
         }
       ],
-      "researched_at": "2026-12-01T17:26:12.127871Z",
+      "researched_at": "2026-12-02T22:46:00.469456Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -212,7 +212,7 @@
           "published_at": "2026-11-30"
         }
       ],
-      "researched_at": "2026-12-01T17:26:27.495751Z",
+      "researched_at": "2026-12-02T22:46:03.431178Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -249,7 +249,7 @@
           "published_at": "2026-11-10"
         }
       ],
-      "researched_at": "2026-12-01T17:26:29.384308Z",
+      "researched_at": "2026-12-02T22:46:05.295683Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -291,7 +291,7 @@
           "published_at": "2026-11-17"
         }
       ],
-      "researched_at": "2026-12-01T17:26:33.913237Z",
+      "researched_at": "2026-12-02T22:46:07.422895Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -328,6 +328,12 @@
           "published_at": "2026-11-28"
         },
         {
+          "title": "Show HN: A 3D shower shelf in Three.js without Blender or heavy HDRIs",
+          "url": "https://showerthoughts.dev/writing/3d-shower-shelf-threejs/",
+          "source": "hackernews",
+          "published_at": "2026-12-02"
+        },
+        {
           "title": "Blender 5.3 released with Gaussian Splat support",
           "url": "https://www.blender.org/download/releases/5-3/",
           "source": "hackernews",
@@ -346,7 +352,7 @@
           "published_at": "2026-11-09"
         }
       ],
-      "researched_at": "2026-12-01T17:26:37.685108Z",
+      "researched_at": "2026-12-02T22:46:11.033202Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -363,8 +369,8 @@
       "title": "Game Development Tools",
       "category": "tools",
       "summary": "So, I rewrote my game in C3",
-      "momentum": null,
-      "velocity_score": null,
+      "momentum": "new-this-week",
+      "velocity_score": 720.0,
       "source_count": 1,
       "sources": [
         "hackernews"
@@ -387,9 +393,15 @@
           "url": "https://roboticoverlords.org/tinyhat/",
           "source": "hackernews",
           "published_at": "2026-11-27"
+        },
+        {
+          "title": "end of freelance web development",
+          "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+          "source": "discovery",
+          "published_at": null
         }
       ],
-      "researched_at": "2026-12-01T17:26:39.430290Z",
+      "researched_at": "2026-12-02T22:46:12.940638Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -399,6 +411,84 @@
         "hackernews": "ok",
         "reddit": "auth-failed"
       }
+    },
+    {
+      "id": "discovery-gamemaker-adopts-godot-ai",
+      "title": "GameMaker adopts Godot AI",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 361 native interactions. GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "momentum": "new-this-week",
+      "velocity_score": 541.5,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "GameMaker adopts Godot AI",
+          "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-02T22:46:12.973410Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-postman-silently-auto-installs-ai-api",
+      "title": "Postman silently auto-installs AI API",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 2,033 native interactions. Postman silently auto-installs AI plugins and attempts to share all API data",
+      "momentum": "building",
+      "velocity_score": 371.17,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Postman silently auto-installs AI API",
+          "url": "https://github.com/postmanlabs/postman-app-support/issues/14370",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-02T22:46:12.973410Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-post-quantum-wireguard-wireguard-v2-ai",
+      "title": "Post Quantum WireGuard WireGuard v2 AI",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 212 native interactions. Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "momentum": "new-this-week",
+      "velocity_score": 318.0,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Post Quantum WireGuard WireGuard v2 AI",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-02T22:46:12.973410Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
     },
     {
       "id": "discovery-gui",
@@ -420,7 +510,7 @@
         }
       ],
       "researched_at": "2026-12-01T17:26:39.463367Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI agents",
@@ -446,7 +536,7 @@
         }
       ],
       "researched_at": "2026-12-01T17:26:39.463367Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
@@ -472,33 +562,7 @@
         }
       ],
       "researched_at": "2026-12-01T17:26:39.463367Z",
-      "coverage": "discovery",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-postman-silently-auto-installs-ai-api",
-      "title": "Postman silently auto-installs AI API",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 2,033 native interactions. Postman silently auto-installs AI plugins and attempts to share all API data",
-      "momentum": "building",
-      "velocity_score": 377.52,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Postman silently auto-installs AI API",
-          "url": "https://github.com/postmanlabs/postman-app-support/issues/14370",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-01T17:26:39.463367Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
@@ -618,9 +682,13 @@
     "x": "skipped-unconfigured"
   },
   "warnings": [
+    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: Truss).",
     "Discovery không có chủ đề vượt ngưỡng.",
     "Giữ chủ đề cũ AI made self-hosting fun again do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ AI talks do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ CrowdGPT A Collaboratively Trained AI do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ GUI do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Squashfs Fix AI AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ York Ban AI Chatbot Toys do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ York Times Photoshop AI features do lần chạy này thiếu dữ liệu.",
     "Nguồn suy giảm: grounding=unreachable, reddit=auth-failed."
