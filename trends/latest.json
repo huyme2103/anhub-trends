@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T02:02:07.043281Z",
+  "generated_at": "2026-12-05T09:10:26.520773Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -9,7 +9,7 @@
       "id": "ai-agents",
       "title": "AI Agents",
       "category": "ai",
-      "summary": "How do they plan on stopping me from using Claude code with the Claude in chrome plugin, or some other computer use agent? At this point it feels like I have an adversarial relationship with many merchants I use online. I wish the simple “you have a product, I have money” relationship was possible. ... Tangent: it was always odd to me that \"booking a [flight|hotel|concert tickets]\" is the canonical example of a task that can be automated by an agent. These are tasks that are: - already streamli…",
+      "summary": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -18,16 +18,16 @@
       ],
       "evidence": [
         {
-          "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
-          "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/",
-          "source": "hackernews",
-          "published_at": "2026-11-11"
-        },
-        {
           "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
           "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
           "source": "hackernews",
           "published_at": "2026-11-26"
+        },
+        {
+          "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
+          "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/",
+          "source": "hackernews",
+          "published_at": "2026-11-11"
         },
         {
           "title": "Crowdsourcing AI Agents to Solve P Equals NP",
@@ -66,7 +66,7 @@
           "published_at": "2026-11-21"
         }
       ],
-      "researched_at": "2026-12-04T02:01:26.587677Z",
+      "researched_at": "2026-12-05T09:07:48.125618Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -83,8 +83,8 @@
       "title": "AI Coding",
       "category": "ai",
       "summary": "Blow argues software development hasn't advanced much since the early 2000s. As a game developer, I want to offer a counter point. In the last 3 years, there have been a lot more indie games of far higher quality than we used to get. I'm thinking of the RTS space right now. The Scouring for example.... It's because the hard part of making software is not coding, but deciding what's worth building (even with LLMs), appropriately modelling the problem and designing the solution (at a conceptual,…",
-      "momentum": null,
-      "velocity_score": null,
+      "momentum": "new-this-week",
+      "velocity_score": 324.56,
       "source_count": 1,
       "sources": [
         "hackernews"
@@ -115,6 +115,18 @@
           "published_at": "2026-11-20"
         },
         {
+          "title": "Port your codebase to Rust with AI coding agents",
+          "url": "https://github.com/erkamyaman/rust-anything",
+          "source": "hackernews",
+          "published_at": "2026-12-04"
+        },
+        {
+          "title": "Show HN: Turaen / Local-first AI coding workspace for Windows",
+          "url": "https://turaen.com/",
+          "source": "hackernews",
+          "published_at": "2026-12-04"
+        },
+        {
           "title": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
           "url": "https://kudelskisecurity.com/research/sandboxing-coding-agents",
           "source": "hackernews",
@@ -125,21 +137,9 @@
           "url": "https://news.ycombinator.com/item?id=50525329",
           "source": "hackernews",
           "published_at": "2026-11-16"
-        },
-        {
-          "title": "AI coding agent setups from 663 Hacker News comments",
-          "url": "https://theainewsreport.com/2026-11-06-hn-agentic-setups-counted.html",
-          "source": "hackernews",
-          "published_at": "2026-11-06"
-        },
-        {
-          "title": "Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents",
-          "url": "https://github.com/HarsH-1877/Dev-Mem",
-          "source": "hackernews",
-          "published_at": "2026-11-26"
         }
       ],
-      "researched_at": "2026-12-04T02:01:37.446757Z",
+      "researched_at": "2026-12-05T09:08:11.160394Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -212,7 +212,7 @@
           "published_at": "2026-11-30"
         }
       ],
-      "researched_at": "2026-12-04T02:01:47.201160Z",
+      "researched_at": "2026-12-05T09:08:15.569775Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -249,7 +249,7 @@
           "published_at": "2026-11-10"
         }
       ],
-      "researched_at": "2026-12-04T02:01:51.872488Z",
+      "researched_at": "2026-12-05T09:08:16.974454Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -291,7 +291,7 @@
           "published_at": "2026-11-17"
         }
       ],
-      "researched_at": "2026-12-04T02:01:54.267419Z",
+      "researched_at": "2026-12-05T09:08:20.141372Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -299,7 +299,7 @@
       "research_status": {
         "grounding": "unreachable",
         "hackernews": "ok",
-        "jobs": "no-results",
+        "jobs": "error",
         "reddit": "auth-failed"
       }
     },
@@ -346,10 +346,10 @@
           "published_at": "2026-12-03"
         },
         {
-          "title": "Forma: 1.2 MB pure-Rust rewrite of headless Blender",
+          "title": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
           "url": "https://github.com/wrong-nebula/forma",
           "source": "hackernews",
-          "published_at": "2026-12-03"
+          "published_at": "2026-12-04"
         },
         {
           "title": "How to bring Gaussian Splatting to the Web using Blender 5.3 [video]",
@@ -364,7 +364,7 @@
           "published_at": "2026-11-09"
         }
       ],
-      "researched_at": "2026-12-04T02:02:00.019401Z",
+      "researched_at": "2026-12-05T09:09:23.784666Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -372,7 +372,7 @@
       "research_status": {
         "grounding": "unreachable",
         "hackernews": "ok",
-        "jobs": "no-results",
+        "jobs": "timeout",
         "reddit": "auth-failed"
       }
     },
@@ -407,7 +407,7 @@
           "published_at": "2026-11-27"
         }
       ],
-      "researched_at": "2026-12-04T02:02:07.012279Z",
+      "researched_at": "2026-12-05T09:10:26.487442Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -417,6 +417,58 @@
         "hackernews": "ok",
         "reddit": "auth-failed"
       }
+    },
+    {
+      "id": "discovery-ai-nsa-2015",
+      "title": "AI NSA 2015",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 1,485 native interactions. Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "momentum": "new-this-week",
+      "velocity_score": 1575.08,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "AI NSA 2015",
+          "url": "https://an.dywa.ng/ecc.html",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-05T09:10:26.520773Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-intellectual-debt-after-generative-ai",
+      "title": "Intellectual Debt After Generative AI",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 959 native interactions. Intellectual Debt After Generative AI",
+      "momentum": "new-this-week",
+      "velocity_score": 1017.17,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Intellectual Debt After Generative AI",
+          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-05T09:10:26.520773Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
     },
     {
       "id": "discovery-gamemaker-adopts-godot-ai",
@@ -599,73 +651,19 @@
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
       "research_status": {}
-    },
-    {
-      "id": "discovery-ai-made-self-hosting-fun-again",
-      "title": "AI made self-hosting fun again",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 1,015 native interactions. AI made self-hosting fun again",
-      "momentum": "new-this-week",
-      "velocity_score": 1076.57,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "AI made self-hosting fun again",
-          "url": "https://janlukas.blog/posts/ai-self-hosting",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-11-27T09:42:49.840731Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-ai-talks",
-      "title": "AI talks",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 296 native interactions. The group chat where your AI talks behind your back",
-      "momentum": "new-this-week",
-      "velocity_score": 444.0,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "AI talks",
-          "url": "https://construct22.com/",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-11-27T09:42:49.840731Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
     }
   ],
   "source_status": {
     "digg": "skipped-unconfigured",
     "grounding": "unreachable",
     "hackernews": "ok",
-    "jobs": "no-results",
+    "jobs": "error",
     "reddit": "auth-failed",
     "x": "skipped-unconfigured"
   },
   "warnings": [
-    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: Minimax M4 Par Muse Wonder).",
+    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: Train RL fine-tuning Nemotron 3.5 Super).",
     "Discovery không có chủ đề vượt ngưỡng.",
-    "Giữ chủ đề cũ AI made self-hosting fun again do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ AI talks do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ CrowdGPT A Collaboratively Trained AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ GUI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ GameMaker adopts Godot AI do lần chạy này thiếu dữ liệu.",
@@ -673,7 +671,7 @@
     "Giữ chủ đề cũ Postman silently auto-installs AI API do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Squashfs Fix AI AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ York Ban AI Chatbot Toys do lần chạy này thiếu dữ liệu.",
-    "Nguồn suy giảm: grounding=unreachable, reddit=auth-failed."
+    "Nguồn suy giảm: grounding=unreachable, jobs=error, reddit=auth-failed."
   ],
   "engine": {
     "name": "last30days",
