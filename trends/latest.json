@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T09:10:26.520773Z",
+  "generated_at": "2026-12-06T08:54:22.164159Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -9,7 +9,7 @@
       "id": "ai-agents",
       "title": "AI Agents",
       "category": "ai",
-      "summary": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+      "summary": "How do they plan on stopping me from using Claude code with the Claude in chrome plugin, or some other computer use agent? At this point it feels like I have an adversarial relationship with many merchants I use online. I wish the simple “you have a product, I have money” relationship was possible. ... Tangent: it was always odd to me that \"booking a [flight|hotel|concert tickets]\" is the canonical example of a task that can be automated by an agent. These are tasks that are: - already streamli…",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -18,16 +18,22 @@
       ],
       "evidence": [
         {
+          "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
+          "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/",
+          "source": "hackernews",
+          "published_at": "2026-11-11"
+        },
+        {
           "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
           "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
           "source": "hackernews",
           "published_at": "2026-11-26"
         },
         {
-          "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
-          "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/",
+          "title": "AI agents ask better questions than KPMG accountants in audit trial",
+          "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
           "source": "hackernews",
-          "published_at": "2026-11-11"
+          "published_at": "2026-11-18"
         },
         {
           "title": "Crowdsourcing AI Agents to Solve P Equals NP",
@@ -40,12 +46,6 @@
           "url": "https://signal.org/blog/protecting-your-privacy/",
           "source": "hackernews",
           "published_at": "2026-11-20"
-        },
-        {
-          "title": "AI agents ask better questions than KPMG accountants in audit trial",
-          "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
-          "source": "hackernews",
-          "published_at": "2026-11-18"
         },
         {
           "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
@@ -66,7 +66,7 @@
           "published_at": "2026-11-21"
         }
       ],
-      "researched_at": "2026-12-05T09:07:48.125618Z",
+      "researched_at": "2026-12-06T08:53:55.868543Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -83,8 +83,8 @@
       "title": "AI Coding",
       "category": "ai",
       "summary": "Blow argues software development hasn't advanced much since the early 2000s. As a game developer, I want to offer a counter point. In the last 3 years, there have been a lot more indie games of far higher quality than we used to get. I'm thinking of the RTS space right now. The Scouring for example.... It's because the hard part of making software is not coding, but deciding what's worth building (even with LLMs), appropriately modelling the problem and designing the solution (at a conceptual,…",
-      "momentum": "new-this-week",
-      "velocity_score": 324.56,
+      "momentum": null,
+      "velocity_score": null,
       "source_count": 1,
       "sources": [
         "hackernews"
@@ -127,19 +127,19 @@
           "published_at": "2026-12-04"
         },
         {
+          "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+          "url": "https://uikits.tech",
+          "source": "hackernews",
+          "published_at": "2026-12-05"
+        },
+        {
           "title": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
           "url": "https://kudelskisecurity.com/research/sandboxing-coding-agents",
           "source": "hackernews",
           "published_at": "2026-11-23"
-        },
-        {
-          "title": "Ask HN: Who's really winning with AI-Coding?",
-          "url": "https://news.ycombinator.com/item?id=50525329",
-          "source": "hackernews",
-          "published_at": "2026-11-16"
         }
       ],
-      "researched_at": "2026-12-05T09:08:11.160394Z",
+      "researched_at": "2026-12-06T08:54:06.530050Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -176,16 +176,16 @@
           "published_at": "2026-11-10"
         },
         {
-          "title": "Chinese frontier AI models carry the fingerprint of export-controlled GPUs",
-          "url": "https://unemploymentlabs.com/checkpoint-forensics",
-          "source": "hackernews",
-          "published_at": "2026-11-12"
-        },
-        {
           "title": "Compare AI models side by side in a spreadsheet format",
           "url": "https://gentable.ai/",
           "source": "hackernews",
           "published_at": "2026-11-30"
+        },
+        {
+          "title": "Chinese frontier AI models carry the fingerprint of export-controlled GPUs",
+          "url": "https://unemploymentlabs.com/checkpoint-forensics",
+          "source": "hackernews",
+          "published_at": "2026-11-12"
         },
         {
           "title": "Anthropic and OpenAI employees fear unreleased AI models too unsafe to release",
@@ -212,7 +212,7 @@
           "published_at": "2026-11-30"
         }
       ],
-      "researched_at": "2026-12-05T09:08:15.569775Z",
+      "researched_at": "2026-12-06T08:54:12.066859Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -249,7 +249,7 @@
           "published_at": "2026-11-10"
         }
       ],
-      "researched_at": "2026-12-05T09:08:16.974454Z",
+      "researched_at": "2026-12-06T08:54:13.466763Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -291,7 +291,7 @@
           "published_at": "2026-11-17"
         }
       ],
-      "researched_at": "2026-12-05T09:08:20.141372Z",
+      "researched_at": "2026-12-06T08:54:16.310767Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -299,7 +299,7 @@
       "research_status": {
         "grounding": "unreachable",
         "hackernews": "ok",
-        "jobs": "error",
+        "jobs": "no-results",
         "reddit": "auth-failed"
       }
     },
@@ -340,16 +340,16 @@
           "published_at": "2026-11-10"
         },
         {
-          "title": "Rust rewrite of Blender: ~800x smaller, over 50x faster, 100x less RAM",
-          "url": "https://www.reddit.com/r/aigamedev/comments/1yb7o7a/i_rewrote_blender_to_11mb_in_rust_800x_smaller/",
-          "source": "hackernews",
-          "published_at": "2026-12-03"
-        },
-        {
           "title": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
           "url": "https://github.com/wrong-nebula/forma",
           "source": "hackernews",
           "published_at": "2026-12-04"
+        },
+        {
+          "title": "Rust rewrite of Blender: ~800x smaller, over 50x faster, 100x less RAM",
+          "url": "https://www.reddit.com/r/aigamedev/comments/1yb7o7a/i_rewrote_blender_to_11mb_in_rust_800x_smaller/",
+          "source": "hackernews",
+          "published_at": "2026-12-03"
         },
         {
           "title": "How to bring Gaussian Splatting to the Web using Blender 5.3 [video]",
@@ -364,7 +364,7 @@
           "published_at": "2026-11-09"
         }
       ],
-      "researched_at": "2026-12-05T09:09:23.784666Z",
+      "researched_at": "2026-12-06T08:54:20.328012Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -372,7 +372,7 @@
       "research_status": {
         "grounding": "unreachable",
         "hackernews": "ok",
-        "jobs": "timeout",
+        "jobs": "no-results",
         "reddit": "auth-failed"
       }
     },
@@ -380,7 +380,7 @@
       "id": "game-dev-tools",
       "title": "Game Development Tools",
       "category": "tools",
-      "summary": "So, I rewrote my game in C3",
+      "summary": "Rust (game) is being rewritten in C#",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -407,7 +407,7 @@
           "published_at": "2026-11-27"
         }
       ],
-      "researched_at": "2026-12-05T09:10:26.487442Z",
+      "researched_at": "2026-12-06T08:54:22.134407Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -417,6 +417,65 @@
         "hackernews": "ok",
         "reddit": "auth-failed"
       }
+    },
+    {
+      "id": "discovery-bitter-lesson-for-agent-memory",
+      "title": "bitter lesson for agent memory",
+      "category": "ai",
+      "summary": "2 listing items on hackernews and reddit generated 396 native interactions. The bitter lesson for agent memory",
+      "momentum": "new-this-week",
+      "velocity_score": 683.1,
+      "source_count": 2,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "evidence": [
+        {
+          "title": "bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "source": "discovery",
+          "published_at": null
+        },
+        {
+          "title": "bitter lesson for agent memory",
+          "url": "https://www.reddit.com/r/AI_Agents/comments/1ye575p/prepending_extracted_fact_summaries_to_our_agent/",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-06T08:54:22.164159Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI agents",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-mistral-vibe",
+      "title": "Mistral Vibe",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 539 native interactions. Mistral Vibe: The coding agent for chonky codebases",
+      "momentum": "new-this-week",
+      "velocity_score": 571.7,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Mistral Vibe",
+          "url": "https://mistral.ai/products/vibe/",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-06T08:54:22.164159Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI agents",
+      "research_status": {}
     },
     {
       "id": "discovery-ai-nsa-2015",
@@ -438,7 +497,7 @@
         }
       ],
       "researched_at": "2026-12-05T09:10:26.520773Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
@@ -464,7 +523,7 @@
         }
       ],
       "researched_at": "2026-12-05T09:10:26.520773Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
@@ -657,21 +716,22 @@
     "digg": "skipped-unconfigured",
     "grounding": "unreachable",
     "hackernews": "ok",
-    "jobs": "error",
+    "jobs": "no-results",
     "reddit": "auth-failed",
     "x": "skipped-unconfigured"
   },
   "warnings": [
-    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: Train RL fine-tuning Nemotron 3.5 Super).",
     "Discovery không có chủ đề vượt ngưỡng.",
+    "Giữ chủ đề cũ AI NSA 2015 do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ CrowdGPT A Collaboratively Trained AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ GUI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ GameMaker adopts Godot AI do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Intellectual Debt After Generative AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Post Quantum WireGuard WireGuard v2 AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Postman silently auto-installs AI API do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Squashfs Fix AI AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ York Ban AI Chatbot Toys do lần chạy này thiếu dữ liệu.",
-    "Nguồn suy giảm: grounding=unreachable, jobs=error, reddit=auth-failed."
+    "Nguồn suy giảm: grounding=unreachable, reddit=auth-failed."
   ],
   "engine": {
     "name": "last30days",
