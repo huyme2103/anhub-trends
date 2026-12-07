@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T08:54:22.164159Z",
+  "generated_at": "2026-12-07T09:52:46.709999Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -30,12 +30,6 @@
           "published_at": "2026-11-26"
         },
         {
-          "title": "AI agents ask better questions than KPMG accountants in audit trial",
-          "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
-          "source": "hackernews",
-          "published_at": "2026-11-18"
-        },
-        {
           "title": "Crowdsourcing AI Agents to Solve P Equals NP",
           "url": "https://pequalnp.com/pnp",
           "source": "hackernews",
@@ -46,6 +40,12 @@
           "url": "https://signal.org/blog/protecting-your-privacy/",
           "source": "hackernews",
           "published_at": "2026-11-20"
+        },
+        {
+          "title": "AI agents ask better questions than KPMG accountants in audit trial",
+          "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
+          "source": "hackernews",
+          "published_at": "2026-11-18"
         },
         {
           "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
@@ -66,7 +66,7 @@
           "published_at": "2026-11-21"
         }
       ],
-      "researched_at": "2026-12-06T08:53:55.868543Z",
+      "researched_at": "2026-12-07T09:52:14.764960Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -133,13 +133,13 @@
           "published_at": "2026-12-05"
         },
         {
-          "title": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
-          "url": "https://kudelskisecurity.com/research/sandboxing-coding-agents",
+          "title": "Show HN: Dial AI Coding Agent",
+          "url": "https://dial.rootatlas.dev/",
           "source": "hackernews",
-          "published_at": "2026-11-23"
+          "published_at": "2026-12-01"
         }
       ],
-      "researched_at": "2026-12-06T08:54:06.530050Z",
+      "researched_at": "2026-12-07T09:52:24.926906Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -176,16 +176,16 @@
           "published_at": "2026-11-10"
         },
         {
-          "title": "Compare AI models side by side in a spreadsheet format",
-          "url": "https://gentable.ai/",
-          "source": "hackernews",
-          "published_at": "2026-11-30"
-        },
-        {
           "title": "Chinese frontier AI models carry the fingerprint of export-controlled GPUs",
           "url": "https://unemploymentlabs.com/checkpoint-forensics",
           "source": "hackernews",
           "published_at": "2026-11-12"
+        },
+        {
+          "title": "Compare AI models side by side in a spreadsheet format",
+          "url": "https://gentable.ai/",
+          "source": "hackernews",
+          "published_at": "2026-11-30"
         },
         {
           "title": "Anthropic and OpenAI employees fear unreleased AI models too unsafe to release",
@@ -200,19 +200,19 @@
           "published_at": "2026-11-30"
         },
         {
-          "title": "Closed AI models dominate the price-performance frontier",
-          "url": "https://village.dev/blog/closed-ai-models-now-dominate-the-price-performance-frontier/",
-          "source": "hackernews",
-          "published_at": "2026-11-06"
-        },
-        {
           "title": "Show HN: Local Bakery: Local AI video generator for open and cloud AI models",
           "url": "https://localbakery.co",
           "source": "hackernews",
           "published_at": "2026-11-30"
+        },
+        {
+          "title": "Why Open-Weight AI Models Are Critical for Freedom – Journal of Democracy",
+          "url": "https://www.journalofdemocracy.org/online-exclusive/why-open-weight-ai-models-are-critical-for-freedom/",
+          "source": "hackernews",
+          "published_at": "2026-12-01"
         }
       ],
-      "researched_at": "2026-12-06T08:54:12.066859Z",
+      "researched_at": "2026-12-07T09:52:28.971559Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -228,7 +228,7 @@
       "id": "mobile-games",
       "title": "Mobile Games",
       "category": "game",
-      "summary": "Ask HN: What is the most secure OS for mobile phone?",
+      "summary": "Herdr Releases Mobile Apps",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -237,19 +237,13 @@
       ],
       "evidence": [
         {
-          "title": "Ask HN: What is the most secure OS for mobile phone?",
-          "url": "https://news.ycombinator.com/item?id=50390644",
-          "source": "hackernews",
-          "published_at": "2026-11-06"
-        },
-        {
           "title": "Herdr Releases Mobile Apps",
           "url": "https://herdr.dev/mobile/",
           "source": "hackernews",
           "published_at": "2026-11-10"
         }
       ],
-      "researched_at": "2026-12-06T08:54:13.466763Z",
+      "researched_at": "2026-12-07T09:52:30.410108Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -264,7 +258,7 @@
       "id": "unity",
       "title": "Unity",
       "category": "unity",
-      "summary": "Silver Lake, Saudi Foreign Wealth Fund held talks to buy Unity game engine",
+      "summary": "Synty Studios Joins Unity, Bringing Artist-Made Assets to Unity Spark",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -273,25 +267,13 @@
       ],
       "evidence": [
         {
-          "title": "Silver Lake, Saudi Foreign Wealth Fund held talks to buy Unity game engine",
-          "url": "https://www.reuters.com/world/silver-lake-pif-have-held-recent-talks-buy-gaming-software-provider-unity-2026-11-05/",
-          "source": "hackernews",
-          "published_at": "2026-11-06"
-        },
-        {
-          "title": "Silver Lake, PIF have held recent talks to buy gaming software provider Unity",
-          "url": "https://www.theverge.com/games/1028484/unity-has-reportedly-had-acquisition-talks-with-silver-lake-and-pif",
-          "source": "hackernews",
-          "published_at": "2026-11-06"
-        },
-        {
           "title": "Synty Studios Joins Unity, Bringing Artist-Made Assets to Unity Spark",
           "url": "https://unity.com/blog/synty-studios-acquisition",
           "source": "hackernews",
           "published_at": "2026-11-17"
         }
       ],
-      "researched_at": "2026-12-06T08:54:16.310767Z",
+      "researched_at": "2026-12-07T09:52:41.181019Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -307,7 +289,7 @@
       "id": "blender",
       "title": "Blender",
       "category": "blender",
-      "summary": "Can I please congratulate you on your README. It rapidly tells me what I'm looking at, and why I might be interested in the project. There are so many READMEs around that ... just don't do that. They ramble about technical implementation details, how their language choice is amazing, and a third of ... I love the general idea behind Blender's UI. And I do appreciate the effort that goes into it, especially in the latest versions as it got much better, But I really really really REALLY don't wan…",
+      "summary": "Show HN: A 3D shower shelf in Three.js without Blender or heavy HDRIs",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -315,12 +297,6 @@
         "hackernews"
       ],
       "evidence": [
-        {
-          "title": "Blender's UI and Runtime: Much Faster Than GPUI",
-          "url": "https://github.com/ppmpreetham/BUI",
-          "source": "hackernews",
-          "published_at": "2026-11-06"
-        },
         {
           "title": "Show HN: A 3D shower shelf in Three.js without Blender or heavy HDRIs",
           "url": "https://showerthoughts.dev/writing/3d-shower-shelf-threejs/",
@@ -352,6 +328,12 @@
           "published_at": "2026-12-03"
         },
         {
+          "title": "Making guns in Blender with LLM agents",
+          "url": "https://tomaytotomato.com/making-guns-in-blender/",
+          "source": "hackernews",
+          "published_at": "2026-12-06"
+        },
+        {
           "title": "How to bring Gaussian Splatting to the Web using Blender 5.3 [video]",
           "url": "https://www.youtube.com/watch?v=TYDuYWaI9PM",
           "source": "hackernews",
@@ -364,7 +346,7 @@
           "published_at": "2026-11-09"
         }
       ],
-      "researched_at": "2026-12-06T08:54:20.328012Z",
+      "researched_at": "2026-12-07T09:52:44.939056Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -380,7 +362,7 @@
       "id": "game-dev-tools",
       "title": "Game Development Tools",
       "category": "tools",
-      "summary": "Rust (game) is being rewritten in C#",
+      "summary": "So, I rewrote my game in C3",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -407,7 +389,7 @@
           "published_at": "2026-11-27"
         }
       ],
-      "researched_at": "2026-12-06T08:54:22.134407Z",
+      "researched_at": "2026-12-07T09:52:46.671521Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -419,16 +401,41 @@
       }
     },
     {
+      "id": "discovery-pelican-ride-3d-ascii",
+      "title": "Pelican Ride 3D ASCII",
+      "category": "blender",
+      "summary": "1 listing item on hackernews generated 558 native interactions. Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+      "momentum": "new-this-week",
+      "velocity_score": 837.0,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Pelican Ride 3D ASCII",
+          "url": "https://chetaslua.github.io/pelican-ride/",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-07T09:52:46.709999Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "3D graphics",
+      "research_status": {}
+    },
+    {
       "id": "discovery-bitter-lesson-for-agent-memory",
       "title": "bitter lesson for agent memory",
       "category": "ai",
-      "summary": "2 listing items on hackernews and reddit generated 396 native interactions. The bitter lesson for agent memory",
+      "summary": "1 listing item on hackernews generated 808 native interactions. The bitter lesson for agent memory",
       "momentum": "new-this-week",
-      "velocity_score": 683.1,
-      "source_count": 2,
+      "velocity_score": 857.01,
+      "source_count": 1,
       "sources": [
-        "hackernews",
-        "reddit"
+        "hackernews"
       ],
       "evidence": [
         {
@@ -436,19 +443,39 @@
           "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
           "source": "discovery",
           "published_at": null
-        },
-        {
-          "title": "bitter lesson for agent memory",
-          "url": "https://www.reddit.com/r/AI_Agents/comments/1ye575p/prepending_extracted_fact_summaries_to_our_agent/",
-          "source": "discovery",
-          "published_at": null
         }
       ],
-      "researched_at": "2026-12-06T08:54:22.164159Z",
+      "researched_at": "2026-12-07T09:52:46.709999Z",
       "coverage": "discovery",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI agents",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-nsa-ai-powered",
+      "title": "NSA AI-powered",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 633 native interactions. NSA weighing restrictions on AI-powered cryptography work",
+      "momentum": "new-this-week",
+      "velocity_score": 671.4,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "NSA AI-powered",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-07T09:52:46.709999Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
       "research_status": {}
     },
     {
@@ -471,7 +498,7 @@
         }
       ],
       "researched_at": "2026-12-06T08:54:22.164159Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI agents",
@@ -727,6 +754,7 @@
     "Giữ chủ đề cũ GUI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ GameMaker adopts Godot AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Intellectual Debt After Generative AI do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Mistral Vibe do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Post Quantum WireGuard WireGuard v2 AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Postman silently auto-installs AI API do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Squashfs Fix AI AI do lần chạy này thiếu dữ liệu.",
