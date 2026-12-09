@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T12:01:08.648211Z",
+  "generated_at": "2026-12-09T12:49:23.605386Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -9,7 +9,7 @@
       "id": "ai-agents",
       "title": "AI Agents",
       "category": "ai",
-      "summary": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+      "summary": "How do they plan on stopping me from using Claude code with the Claude in chrome plugin, or some other computer use agent? At this point it feels like I have an adversarial relationship with many merchants I use online. I wish the simple “you have a product, I have money” relationship was possible. ... Tangent: it was always odd to me that \"booking a [flight|hotel|concert tickets]\" is the canonical example of a task that can be automated by an agent. These are tasks that are: - already streamli…",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -18,16 +18,22 @@
       ],
       "evidence": [
         {
+          "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
+          "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/",
+          "source": "hackernews",
+          "published_at": "2026-11-11"
+        },
+        {
           "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
           "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
           "source": "hackernews",
           "published_at": "2026-11-26"
         },
         {
-          "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
-          "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/",
+          "title": "AI agents ask better questions than KPMG accountants in audit trial",
+          "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
           "source": "hackernews",
-          "published_at": "2026-11-11"
+          "published_at": "2026-11-18"
         },
         {
           "title": "Crowdsourcing AI Agents to Solve P Equals NP",
@@ -42,31 +48,25 @@
           "published_at": "2026-11-20"
         },
         {
-          "title": "AI agents ask better questions than KPMG accountants in audit trial",
-          "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
-          "source": "hackernews",
-          "published_at": "2026-11-18"
-        },
-        {
           "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
           "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
           "source": "hackernews",
           "published_at": "2026-11-17"
         },
         {
+          "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+          "url": "https://github.com/riseandignite/minimail",
+          "source": "hackernews",
+          "published_at": "2026-12-08"
+        },
+        {
           "title": "My AI agents found an unmapped Maya site?",
           "url": "https://pietromiotti.com/latest/maya-site",
           "source": "hackernews",
           "published_at": "2026-11-11"
-        },
-        {
-          "title": "Pandex – Official European Law for AI Agents, over MCP",
-          "url": "https://www.pandex.io",
-          "source": "hackernews",
-          "published_at": "2026-11-21"
         }
       ],
-      "researched_at": "2026-12-08T11:54:50.247934Z",
+      "researched_at": "2026-12-09T12:48:57.189588Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -74,7 +74,7 @@
       "research_status": {
         "grounding": "unreachable",
         "hackernews": "ok",
-        "jobs": "timeout",
+        "jobs": "no-results",
         "reddit": "auth-failed"
       }
     },
@@ -139,7 +139,7 @@
           "published_at": "2026-12-01"
         }
       ],
-      "researched_at": "2026-12-08T11:55:53.255425Z",
+      "researched_at": "2026-12-09T12:49:08.036625Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -147,7 +147,7 @@
       "research_status": {
         "grounding": "unreachable",
         "hackernews": "ok",
-        "jobs": "timeout",
+        "jobs": "no-results",
         "reddit": "auth-failed"
       }
     },
@@ -176,16 +176,22 @@
           "published_at": "2026-11-10"
         },
         {
+          "title": "Compare AI models side by side in a spreadsheet format",
+          "url": "https://gentable.ai/",
+          "source": "hackernews",
+          "published_at": "2026-11-30"
+        },
+        {
           "title": "Chinese frontier AI models carry the fingerprint of export-controlled GPUs",
           "url": "https://unemploymentlabs.com/checkpoint-forensics",
           "source": "hackernews",
           "published_at": "2026-11-12"
         },
         {
-          "title": "Compare AI models side by side in a spreadsheet format",
-          "url": "https://gentable.ai/",
+          "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+          "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
           "source": "hackernews",
-          "published_at": "2026-11-30"
+          "published_at": "2026-12-08"
         },
         {
           "title": "Anthropic and OpenAI employees fear unreleased AI models too unsafe to release",
@@ -204,15 +210,9 @@
           "url": "https://localbakery.co",
           "source": "hackernews",
           "published_at": "2026-11-30"
-        },
-        {
-          "title": "AI Models Know What Women, Peace and Security Is. They Just Don't Bring It Up",
-          "url": "https://blog.cip.org/p/ai-models-know-what-women-peace-and",
-          "source": "hackernews",
-          "published_at": "2026-11-12"
         }
       ],
-      "researched_at": "2026-12-08T11:56:56.412595Z",
+      "researched_at": "2026-12-09T12:49:12.294043Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -220,7 +220,7 @@
       "research_status": {
         "grounding": "unreachable",
         "hackernews": "ok",
-        "jobs": "timeout",
+        "jobs": "no-results",
         "reddit": "auth-failed"
       }
     },
@@ -243,7 +243,7 @@
           "published_at": "2026-11-10"
         }
       ],
-      "researched_at": "2026-12-08T11:57:59.230905Z",
+      "researched_at": "2026-12-09T12:49:13.826099Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -273,7 +273,7 @@
           "published_at": "2026-11-17"
         }
       ],
-      "researched_at": "2026-12-08T11:59:02.258351Z",
+      "researched_at": "2026-12-09T12:49:15.912616Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -281,7 +281,7 @@
       "research_status": {
         "grounding": "unreachable",
         "hackernews": "ok",
-        "jobs": "timeout",
+        "jobs": "no-results",
         "reddit": "auth-failed"
       }
     },
@@ -346,7 +346,7 @@
           "published_at": "2026-11-09"
         }
       ],
-      "researched_at": "2026-12-08T12:00:05.712393Z",
+      "researched_at": "2026-12-09T12:49:21.430122Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -354,7 +354,7 @@
       "research_status": {
         "grounding": "unreachable",
         "hackernews": "ok",
-        "jobs": "timeout",
+        "jobs": "no-results",
         "reddit": "auth-failed"
       }
     },
@@ -363,8 +363,8 @@
       "title": "Game Development Tools",
       "category": "tools",
       "summary": "So, I rewrote my game in C3",
-      "momentum": null,
-      "velocity_score": null,
+      "momentum": "new-this-week",
+      "velocity_score": 805.04,
       "source_count": 1,
       "sources": [
         "hackernews"
@@ -387,9 +387,15 @@
           "url": "https://roboticoverlords.org/tinyhat/",
           "source": "hackernews",
           "published_at": "2026-11-27"
+        },
+        {
+          "title": "Local LLM development is here",
+          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+          "source": "discovery",
+          "published_at": null
         }
       ],
-      "researched_at": "2026-12-08T12:01:08.609287Z",
+      "researched_at": "2026-12-09T12:49:23.574467Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -399,6 +405,58 @@
         "hackernews": "ok",
         "reddit": "auth-failed"
       }
+    },
+    {
+      "id": "discovery-anti-ai-motivations",
+      "title": "anti-AI motivations",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 711 native interactions. I am curious about the anti-AI motivations",
+      "momentum": "new-this-week",
+      "velocity_score": 754.13,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "anti-AI motivations",
+          "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-09T12:49:23.605386Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-state-of-ai-2026",
+      "title": "State of AI 2026",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 672 native interactions. State of AI, 2026",
+      "momentum": "new-this-week",
+      "velocity_score": 712.76,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "State of AI 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-09T12:49:23.605386Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
     },
     {
       "id": "discovery-ai-skill-irrelevant",
@@ -420,7 +478,7 @@
         }
       ],
       "researched_at": "2026-12-08T12:01:08.648211Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
@@ -659,100 +717,21 @@
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
       "research_status": {}
-    },
-    {
-      "id": "discovery-gui",
-      "title": "GUI",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 211 native interactions. Show HN: A GUI for polishing the text your coding agent writes",
-      "momentum": "new-this-week",
-      "velocity_score": 316.5,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "GUI",
-          "url": "https://draftmux.raine.dev/",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-01T17:26:39.463367Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI agents",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-crowdgpt-a-collaboratively-trained-ai",
-      "title": "CrowdGPT A Collaboratively Trained AI",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 785 native interactions. CrowdGPT – A Collaboratively Trained AI",
-      "momentum": "new-this-week",
-      "velocity_score": 832.62,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "CrowdGPT A Collaboratively Trained AI",
-          "url": "https://www.crowdgpt.net/",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-01T17:26:39.463367Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-squashfs-fix-ai-ai",
-      "title": "Squashfs Fix AI AI",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 354 native interactions. Squashfs: Fix a lot of AI issues and AI style issues",
-      "momentum": "new-this-week",
-      "velocity_score": 531.0,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Squashfs Fix AI AI",
-          "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-01T17:26:39.463367Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
     }
   ],
   "source_status": {
     "digg": "skipped-unconfigured",
     "grounding": "unreachable",
     "hackernews": "ok",
-    "jobs": "timeout",
+    "jobs": "no-results",
     "reddit": "auth-failed",
     "x": "skipped-unconfigured"
   },
   "warnings": [
-    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: Qwen 4 LLM).",
+    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: 48 days).",
     "Discovery không có chủ đề vượt ngưỡng.",
     "Giữ chủ đề cũ AI NSA 2015 do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ CrowdGPT A Collaboratively Trained AI do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ GUI do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ AI Skill Irrelevant do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ GameMaker adopts Godot AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Intellectual Debt After Generative AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Mistral Vibe do lần chạy này thiếu dữ liệu.",
@@ -760,9 +739,8 @@
     "Giữ chủ đề cũ Pelican Ride 3D ASCII do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Post Quantum WireGuard WireGuard v2 AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Postman silently auto-installs AI API do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ Squashfs Fix AI AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ bitter lesson for agent memory do lần chạy này thiếu dữ liệu.",
-    "Nguồn suy giảm: grounding=unreachable, jobs=timeout, reddit=auth-failed."
+    "Nguồn suy giảm: grounding=unreachable, reddit=auth-failed."
   ],
   "engine": {
     "name": "last30days",
