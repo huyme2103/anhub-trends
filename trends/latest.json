@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T16:27:26.565206Z",
+  "generated_at": "2026-12-12T15:38:29.085172Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -9,7 +9,7 @@
       "id": "ai-agents",
       "title": "AI Agents",
       "category": "ai",
-      "summary": "How do they plan on stopping me from using Claude code with the Claude in chrome plugin, or some other computer use agent? At this point it feels like I have an adversarial relationship with many merchants I use online. I wish the simple “you have a product, I have money” relationship was possible. ... Tangent: it was always odd to me that \"booking a [flight|hotel|concert tickets]\" is the canonical example of a task that can be automated by an agent. These are tasks that are: - already streamli…",
+      "summary": "I don't use LLMs much outside of coding. I find their writing wordy and insipid. But they remember details like a steel trap. Take a topic that's tedious and boring and detailed and ask if you've covered all the bases. That has saved me on a few occasions from being too bored or fatigued to remember... READ TFA- The experiment is conducted by KPMG itself. The result of this experiment is the equivalent of 'most of the code in faang today is written by AI'. The task of auditing a business is ext…",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -18,10 +18,10 @@
       ],
       "evidence": [
         {
-          "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
-          "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/",
+          "title": "AI agents ask better questions than KPMG accountants in audit trial",
+          "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
           "source": "hackernews",
-          "published_at": "2026-11-11"
+          "published_at": "2026-11-18"
         },
         {
           "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
@@ -42,12 +42,6 @@
           "published_at": "2026-11-20"
         },
         {
-          "title": "AI agents ask better questions than KPMG accountants in audit trial",
-          "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
-          "source": "hackernews",
-          "published_at": "2026-11-18"
-        },
-        {
           "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
           "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
           "source": "hackernews",
@@ -60,13 +54,19 @@
           "published_at": "2026-12-08"
         },
         {
-          "title": "My AI agents found an unmapped Maya site?",
-          "url": "https://pietromiotti.com/latest/maya-site",
+          "title": "Pandex – Official European Law for AI Agents, over MCP",
+          "url": "https://www.pandex.io",
           "source": "hackernews",
-          "published_at": "2026-11-11"
+          "published_at": "2026-11-21"
+        },
+        {
+          "title": "AI agents now control part of DeepMind's compute for Gemini experiments",
+          "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
+          "source": "hackernews",
+          "published_at": "2026-11-27"
         }
       ],
-      "researched_at": "2026-12-11T16:27:00.399755Z",
+      "researched_at": "2026-12-12T15:38:01.687814Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -121,6 +121,12 @@
           "published_at": "2026-12-11"
         },
         {
+          "title": "Proton Lumo Code and API: Private AI for Coding and Building",
+          "url": "https://proton.me/blog/lumo-code-api",
+          "source": "hackernews",
+          "published_at": "2026-12-11"
+        },
+        {
           "title": "Port your codebase to Rust with AI coding agents",
           "url": "https://github.com/erkamyaman/rust-anything",
           "source": "hackernews",
@@ -131,15 +137,9 @@
           "url": "https://turaen.com/",
           "source": "hackernews",
           "published_at": "2026-12-04"
-        },
-        {
-          "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
-          "url": "https://uikits.tech",
-          "source": "hackernews",
-          "published_at": "2026-12-05"
         }
       ],
-      "researched_at": "2026-12-11T16:27:11.310208Z",
+      "researched_at": "2026-12-12T15:38:11.730694Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -156,8 +156,8 @@
       "title": "AI Models",
       "category": "ai",
       "summary": "People should push back on hard on this. The race to create $100T super companies that dominate the world hinges on proprietary AI models. This would entrench them permanently. We should go the other way, and force AI model companies to release their weights into the public domain, as a means of bot... Maybe a dumb question… why can’t the open weight models just host their files on a different website available to all even after HuggingFace and the rest turn off? Hosted in the EU, Canada, Japan…",
-      "momentum": "new-this-week",
-      "velocity_score": 657.0,
+      "momentum": null,
+      "velocity_score": null,
       "source_count": 1,
       "sources": [
         "hackernews"
@@ -170,7 +170,7 @@
           "published_at": "2026-12-11"
         },
         {
-          "title": "OpenFace – a permanent archive for open-source AI models",
+          "title": "OpenFace – A permanent archive for open-source AI models",
           "url": "https://openface.co/",
           "source": "hackernews",
           "published_at": "2026-12-11"
@@ -212,7 +212,7 @@
           "published_at": "2026-11-30"
         }
       ],
-      "researched_at": "2026-12-11T16:27:15.661245Z",
+      "researched_at": "2026-12-12T15:38:15.527217Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -249,16 +249,22 @@
           "published_at": "2026-11-20"
         },
         {
+          "title": "Estonia's top court overturns decision to allow mobile device voting in election",
+          "url": "https://news.err.ee/1610208910/estonia-s-top-court-overturns-decision-to-allow-mobile-device-voting-in-2027-election",
+          "source": "hackernews",
+          "published_at": "2026-11-30"
+        },
+        {
           "title": "The mobile-home trap: How a Warren Buffett empire preys on the poor",
           "url": "https://www.seattletimes.com/business/real-estate/the-mobile-home-trap-how-a-warren-buffett-empire-preys-on-the-poor/",
           "source": "hackernews",
           "published_at": "2026-12-02"
         },
         {
-          "title": "Estonia's top court overturns decision to allow mobile device voting in election",
-          "url": "https://news.err.ee/1610208910/estonia-s-top-court-overturns-decision-to-allow-mobile-device-voting-in-2027-election",
+          "title": "Discord's Rust client enters Nitro early access on desktop and mobile",
+          "url": "https://www.techpowerup.com/355742/discords-rebuilt-rust-client-enters-nitro-early-access-on-desktop-and-mobile",
           "source": "hackernews",
-          "published_at": "2026-11-30"
+          "published_at": "2026-12-12"
         },
         {
           "title": "Show HN: RayClay – an open source C app framework for desktop, mobile, and web",
@@ -277,15 +283,9 @@
           "url": "https://arstechnica.com/tech-policy/2026/11/t-mobile-illegally-imposed-50-gb-cap-on-low-income-home-internet-plan-ny-says/",
           "source": "hackernews",
           "published_at": "2026-11-12"
-        },
-        {
-          "title": "NY is forcing T-Mobile to stop putting data caps on low-income home internet",
-          "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-and-governor-hochul-improve-access-affordable-home",
-          "source": "hackernews",
-          "published_at": "2026-11-11"
         }
       ],
-      "researched_at": "2026-12-11T16:27:18.553301Z",
+      "researched_at": "2026-12-12T15:38:18.084682Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -315,7 +315,7 @@
           "published_at": "2026-11-17"
         }
       ],
-      "researched_at": "2026-12-11T16:27:20.933359Z",
+      "researched_at": "2026-12-12T15:38:24.133103Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -364,6 +364,12 @@
           "published_at": "2026-12-04"
         },
         {
+          "title": "6.3 Astra Recreated the Original Sutro Baths in Blender",
+          "url": "https://twitter.com/sharifshameem/status/2131470229683548483",
+          "source": "hackernews",
+          "published_at": "2026-12-11"
+        },
+        {
           "title": "Rust rewrite of Blender: ~800x smaller, over 50x faster, 100x less RAM",
           "url": "https://www.reddit.com/r/aigamedev/comments/1yb7o7a/i_rewrote_blender_to_11mb_in_rust_800x_smaller/",
           "source": "hackernews",
@@ -382,7 +388,7 @@
           "published_at": "2026-11-24"
         }
       ],
-      "researched_at": "2026-12-11T16:27:24.920397Z",
+      "researched_at": "2026-12-12T15:38:27.466598Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -398,19 +404,19 @@
       "id": "game-dev-tools",
       "title": "Game Development Tools",
       "category": "tools",
-      "summary": "Somewhat related [1]: > Years ago, I was working at Video Seven, a now-vanished video adapter manufacturer, helping to develop a VGA clone. The fellow who was designing Video Seven’s VGA chip, Tom Wilson, had worked around the clock for months to make his VGA run as fast as possible, and was confide... Back in the MS-DOS days, my friend Ward Christensen worked at IBM in Technical Sales Support. They had a file informally maintained that listed every single product they had for sale, in a format…",
-      "momentum": null,
-      "velocity_score": null,
+      "summary": "It's great. Thanks for sharing. Is your Rust code anywhere? I'd like to get involved :) As a person that always wanted to get into 3d printing but didn't really have the time to get proficient with gui CAD the AI generated CAD for 3d printing really has me excited. I generated a similar interactive viewer for my personal project. It was a great way to verify the design and iterate wi... Cute. Back in 2004, Jeri Ellsworth made a commercial product like that. It had 30 games for the Commodore 64…",
+      "momentum": "new-this-week",
+      "velocity_score": 352.47,
       "source_count": 1,
       "sources": [
         "hackernews"
       ],
       "evidence": [
         {
-          "title": "A great old-timey game-programming hack (2013)",
-          "url": "https://blog.moertel.com/posts/2013-12-14-great-old-timey-game-programming-hack.html",
+          "title": "Show HN: I built a retro game console for my kids",
+          "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
           "source": "hackernews",
-          "published_at": "2026-11-11"
+          "published_at": "2026-12-10"
         },
         {
           "title": "Tiny Hat – Linux distro for retro game development",
@@ -419,7 +425,7 @@
           "published_at": "2026-11-27"
         }
       ],
-      "researched_at": "2026-12-11T16:27:26.526938Z",
+      "researched_at": "2026-12-12T15:38:29.052771Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -429,6 +435,58 @@
         "hackernews": "ok",
         "reddit": "auth-failed"
       }
+    },
+    {
+      "id": "discovery-search-ai-rigs",
+      "title": "Search AI rigs",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 538 native interactions. Search smuggling: AI rigs its research to prove its point",
+      "momentum": "new-this-week",
+      "velocity_score": 807.0,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Search AI rigs",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-12T15:38:29.085172Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-technical-books-for-learning-ai",
+      "title": "Technical books for learning AI",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 406 native interactions. Ask HN: Technical books for learning AI?",
+      "momentum": "new-this-week",
+      "velocity_score": 430.63,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Technical books for learning AI",
+          "url": "https://news.ycombinator.com/item?id=50854831",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-12T15:38:29.085172Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
     },
     {
       "id": "discovery-anti-ai-motivations",
@@ -611,58 +669,6 @@
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI agents",
       "research_status": {}
-    },
-    {
-      "id": "discovery-ai-nsa-2015",
-      "title": "AI NSA 2015",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 1,485 native interactions. Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "momentum": "new-this-week",
-      "velocity_score": 1575.08,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "AI NSA 2015",
-          "url": "https://an.dywa.ng/ecc.html",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-05T09:10:26.520773Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-intellectual-debt-after-generative-ai",
-      "title": "Intellectual Debt After Generative AI",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 959 native interactions. Intellectual Debt After Generative AI",
-      "momentum": "new-this-week",
-      "velocity_score": 1017.17,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Intellectual Debt After Generative AI",
-          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-05T09:10:26.520773Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
     }
   ],
   "source_status": {
@@ -674,11 +680,10 @@
     "x": "skipped-unconfigured"
   },
   "warnings": [
-    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: Forward Deployed Engineering LangChain Microsoft Salesforce).",
+    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: Benchmarked LangGraph CrewAI).",
+    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: Phosphor3D rendering 3D HTML5 1996).",
     "Discovery không có chủ đề vượt ngưỡng.",
-    "Giữ chủ đề cũ AI NSA 2015 do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ AI Skill Irrelevant do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ Intellectual Debt After Generative AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Mistral Vibe do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ NSA AI-powered do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Pelican Ride 3D ASCII do lần chạy này thiếu dữ liệu.",
