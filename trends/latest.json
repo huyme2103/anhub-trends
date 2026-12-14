@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-13T14:29:16.317341Z",
+  "generated_at": "2026-12-14T15:41:49.931642Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -22,6 +22,12 @@
           "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
           "source": "hackernews",
           "published_at": "2026-11-18"
+        },
+        {
+          "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "url": "https://www.air.security/blog-posts/ai-hulud",
+          "source": "hackernews",
+          "published_at": "2026-12-13"
         },
         {
           "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
@@ -48,25 +54,19 @@
           "published_at": "2026-11-17"
         },
         {
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "source": "hackernews",
+          "published_at": "2026-12-12"
+        },
+        {
           "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
           "url": "https://github.com/riseandignite/minimail",
           "source": "hackernews",
           "published_at": "2026-12-08"
-        },
-        {
-          "title": "Pandex – Official European Law for AI Agents, over MCP",
-          "url": "https://www.pandex.io",
-          "source": "hackernews",
-          "published_at": "2026-11-21"
-        },
-        {
-          "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-          "url": "https://fleetlayer.ai/",
-          "source": "hackernews",
-          "published_at": "2026-11-28"
         }
       ],
-      "researched_at": "2026-12-13T14:28:48.395386Z",
+      "researched_at": "2026-12-14T15:41:25.994806Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -82,7 +82,7 @@
       "id": "ai-coding",
       "title": "AI Coding",
       "category": "ai",
-      "summary": "Blow argues software development hasn't advanced much since the early 2000s. As a game developer, I want to offer a counter point. In the last 3 years, there have been a lot more indie games of far higher quality than we used to get. I'm thinking of the RTS space right now. The Scouring for example.... It's because the hard part of making software is not coding, but deciding what's worth building (even with LLMs), appropriately modelling the problem and designing the solution (at a conceptual,…",
+      "summary": "Newb here. So if it's a harness I assume it replaces something like Claude Code. Meaning it has tools? Where is the documentation of all the tools it has? That would have seemed like the number one feature for me, but when I read the Github page I have no idea what this can do over using Claude Code... Previously: https://news.ycombinator.com/item?id=50315226 A 5mb binary for windows? Wow I'm looking forward to try this!",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -91,22 +91,16 @@
       ],
       "evidence": [
         {
-          "title": "Jonathan Blow – If AI solved coding, why is my software still the same? [video]",
-          "url": "https://www.youtube.com/watch?v=IRK8h67ol7Q",
+          "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
+          "url": "https://github.com/skeeto/prospero",
           "source": "hackernews",
-          "published_at": "2026-11-13"
+          "published_at": "2026-11-27"
         },
         {
           "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
           "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
           "source": "hackernews",
           "published_at": "2026-11-17"
-        },
-        {
-          "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-          "url": "https://github.com/skeeto/prospero",
-          "source": "hackernews",
-          "published_at": "2026-11-27"
         },
         {
           "title": "Epic Games Turns to AI Coding for the Unreal Engine",
@@ -137,9 +131,15 @@
           "url": "https://github.com/erkamyaman/rust-anything",
           "source": "hackernews",
           "published_at": "2026-12-04"
+        },
+        {
+          "title": "Show HN: Turaen / Local-first AI coding workspace for Windows",
+          "url": "https://turaen.com/",
+          "source": "hackernews",
+          "published_at": "2026-12-04"
         }
       ],
-      "researched_at": "2026-12-13T14:28:58.681562Z",
+      "researched_at": "2026-12-14T15:41:36.387625Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -212,7 +212,7 @@
           "published_at": "2026-11-30"
         }
       ],
-      "researched_at": "2026-12-13T14:29:06.940251Z",
+      "researched_at": "2026-12-14T15:41:39.819766Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -243,7 +243,7 @@
           "published_at": "2026-12-02"
         }
       ],
-      "researched_at": "2026-12-13T14:29:08.793774Z",
+      "researched_at": "2026-12-14T15:41:42.078956Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -273,7 +273,7 @@
           "published_at": "2026-11-17"
         }
       ],
-      "researched_at": "2026-12-13T14:29:10.983747Z",
+      "researched_at": "2026-12-14T15:41:44.418805Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -322,16 +322,16 @@
           "published_at": "2026-12-13"
         },
         {
-          "title": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
-          "url": "https://github.com/wrong-nebula/forma",
-          "source": "hackernews",
-          "published_at": "2026-12-04"
-        },
-        {
           "title": "6.3 Astra Recreated the Original Sutro Baths in Blender",
           "url": "https://twitter.com/sharifshameem/status/2131470229683548483",
           "source": "hackernews",
           "published_at": "2026-12-11"
+        },
+        {
+          "title": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
+          "url": "https://github.com/wrong-nebula/forma",
+          "source": "hackernews",
+          "published_at": "2026-12-04"
         },
         {
           "title": "Rust rewrite of Blender: ~800x smaller, over 50x faster, 100x less RAM",
@@ -346,7 +346,7 @@
           "published_at": "2026-12-06"
         }
       ],
-      "researched_at": "2026-12-13T14:29:14.847274Z",
+      "researched_at": "2026-12-14T15:41:48.446354Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -362,7 +362,7 @@
       "id": "game-dev-tools",
       "title": "Game Development Tools",
       "category": "tools",
-      "summary": "Cute. Back in 2004, Jeri Ellsworth made a commercial product like that. It had 30 games for the Commodore 64 built into a joystick, with analog video out.[1] It's time for a later version, for people who don't want to go all the way back to the C-64. She had a really nice take on tabletop VR, but t... Love it! One thing that I would change, is to have a main menu and not insta-load. Why? Cause the waiting, the sound, the boot animations is a gaming experience itself. I still remember every cons…",
+      "summary": "Cool! I've seen a similar concept with a RFID using cardridges. But this is also very cool! I also love the fact you have a \"parental\" view on your phone so you can manage bonus play time. Just wondering for the OS did you use Raspbian or did you create a minimal Linux that starts to your engine dir... Cute. Back in 2004, Jeri Ellsworth made a commercial product like that. It had 30 games for the Commodore 64 built into a joystick, with analog video out.[1] It's time for a later version, for pe…",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -383,7 +383,7 @@
           "published_at": "2026-11-27"
         }
       ],
-      "researched_at": "2026-12-13T14:29:16.284700Z",
+      "researched_at": "2026-12-14T15:41:49.899968Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -414,7 +414,7 @@
         }
       ],
       "researched_at": "2026-12-13T14:29:16.317341Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "game development",
@@ -549,84 +549,6 @@
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
       "research_status": {}
-    },
-    {
-      "id": "discovery-pelican-ride-3d-ascii",
-      "title": "Pelican Ride 3D ASCII",
-      "category": "blender",
-      "summary": "1 listing item on hackernews generated 558 native interactions. Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
-      "momentum": "new-this-week",
-      "velocity_score": 837.0,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Pelican Ride 3D ASCII",
-          "url": "https://chetaslua.github.io/pelican-ride/",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-07T09:52:46.709999Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "3D graphics",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-bitter-lesson-for-agent-memory",
-      "title": "bitter lesson for agent memory",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 808 native interactions. The bitter lesson for agent memory",
-      "momentum": "new-this-week",
-      "velocity_score": 857.01,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "bitter lesson for agent memory",
-          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-07T09:52:46.709999Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI agents",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-nsa-ai-powered",
-      "title": "NSA AI-powered",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 633 native interactions. NSA weighing restrictions on AI-powered cryptography work",
-      "momentum": "new-this-week",
-      "velocity_score": 671.4,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "NSA AI-powered",
-          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-07T09:52:46.709999Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
     }
   ],
   "source_status": {
@@ -638,16 +560,15 @@
     "x": "skipped-unconfigured"
   },
   "warnings": [
-    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: LangChain LangGraph Looking).",
+    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: AI).",
+    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: Aware LLMs).",
     "Discovery không có chủ đề vượt ngưỡng.",
     "Giữ chủ đề cũ AI Skill Irrelevant do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ NSA AI-powered do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ Pelican Ride 3D ASCII do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Search AI rigs do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ State of AI 2026 do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ TableTop-Beamer Atmospheric do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Technical books for learning AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ anti-AI motivations do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ bitter lesson for agent memory do lần chạy này thiếu dữ liệu.",
     "Nguồn suy giảm: grounding=unreachable, reddit=auth-failed."
   ],
   "engine": {
