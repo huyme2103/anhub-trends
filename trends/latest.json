@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T12:27:31.601551Z",
+  "generated_at": "2026-12-17T07:20:32.245930Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -66,7 +66,7 @@
           "published_at": "2026-12-12"
         }
       ],
-      "researched_at": "2026-12-16T12:27:05.020782Z",
+      "researched_at": "2026-12-17T07:20:10.755610Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -139,7 +139,7 @@
           "published_at": "2026-12-04"
         }
       ],
-      "researched_at": "2026-12-16T12:27:15.755848Z",
+      "researched_at": "2026-12-17T07:20:20.345009Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -212,7 +212,7 @@
           "published_at": "2026-11-24"
         }
       ],
-      "researched_at": "2026-12-16T12:27:20.118826Z",
+      "researched_at": "2026-12-17T07:20:23.355295Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -243,7 +243,7 @@
           "published_at": "2026-12-02"
         }
       ],
-      "researched_at": "2026-12-16T12:27:21.515584Z",
+      "researched_at": "2026-12-17T07:20:25.310443Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -279,7 +279,7 @@
           "published_at": "2026-11-17"
         }
       ],
-      "researched_at": "2026-12-16T12:27:24.600018Z",
+      "researched_at": "2026-12-17T07:20:27.162461Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -328,16 +328,16 @@
           "published_at": "2026-12-13"
         },
         {
-          "title": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
-          "url": "https://github.com/wrong-nebula/forma",
-          "source": "hackernews",
-          "published_at": "2026-12-04"
-        },
-        {
           "title": "6.3 Astra Recreated the Original Sutro Baths in Blender",
           "url": "https://twitter.com/sharifshameem/status/2131470229683548483",
           "source": "hackernews",
           "published_at": "2026-12-11"
+        },
+        {
+          "title": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
+          "url": "https://github.com/wrong-nebula/forma",
+          "source": "hackernews",
+          "published_at": "2026-12-04"
         },
         {
           "title": "Rust rewrite of Blender: ~800x smaller, over 50x faster, 100x less RAM",
@@ -352,7 +352,7 @@
           "published_at": "2026-12-06"
         }
       ],
-      "researched_at": "2026-12-16T12:27:29.995667Z",
+      "researched_at": "2026-12-17T07:20:29.957544Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -369,8 +369,8 @@
       "title": "Game Development Tools",
       "category": "tools",
       "summary": "Cute. Back in 2004, Jeri Ellsworth made a commercial product like that. It had 30 games for the Commodore 64 built into a joystick, with analog video out.[1] It's time for a later version, for people who don't want to go all the way back to the C-64. She had a really nice take on tabletop VR, but t... Love it! One thing that I would change, is to have a main menu and not insta-load. Why? Cause the waiting, the sound, the boot animations is a gaming experience itself. I still remember every cons…",
-      "momentum": null,
-      "velocity_score": null,
+      "momentum": "new-this-week",
+      "velocity_score": 896.26,
       "source_count": 1,
       "sources": [
         "hackernews"
@@ -393,9 +393,15 @@
           "url": "https://roboticoverlords.org/tinyhat/",
           "source": "hackernews",
           "published_at": "2026-11-27"
+        },
+        {
+          "title": "Allstate AI tools",
+          "url": "https://www.allstate.com/serviceupdate",
+          "source": "discovery",
+          "published_at": null
         }
       ],
-      "researched_at": "2026-12-16T12:27:31.546543Z",
+      "researched_at": "2026-12-17T07:20:32.213684Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -405,6 +411,58 @@
         "hackernews": "ok",
         "reddit": "auth-failed"
       }
+    },
+    {
+      "id": "discovery-ai-undermines",
+      "title": "AI undermines",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 661 native interactions. AI undermines decades of research on effective problem solving",
+      "momentum": "new-this-week",
+      "velocity_score": 701.1,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "AI undermines",
+          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-17T07:20:32.245930Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-80-ai",
+      "title": "80 AI",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 307 native interactions. Show HN: I'm 80 and built a wisdom playground with AI",
+      "momentum": "new-this-week",
+      "velocity_score": 325.62,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "80 AI",
+          "url": "https://wisdomtable.ai/",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-17T07:20:32.245930Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
     },
     {
       "id": "discovery-ai",
@@ -426,7 +484,7 @@
         }
       ],
       "researched_at": "2026-12-16T12:27:31.601551Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
@@ -452,7 +510,7 @@
         }
       ],
       "researched_at": "2026-12-16T12:27:31.601551Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
@@ -478,7 +536,7 @@
         }
       ],
       "researched_at": "2026-12-16T12:27:31.601551Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
@@ -561,58 +619,6 @@
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
       "research_status": {}
-    },
-    {
-      "id": "discovery-anti-ai-motivations",
-      "title": "anti-AI motivations",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 711 native interactions. I am curious about the anti-AI motivations",
-      "momentum": "new-this-week",
-      "velocity_score": 754.13,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "anti-AI motivations",
-          "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-09T12:49:23.605386Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-state-of-ai-2026",
-      "title": "State of AI 2026",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 672 native interactions. State of AI, 2026",
-      "momentum": "new-this-week",
-      "velocity_score": 712.76,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "State of AI 2026",
-          "url": "https://openrouter.ai/state-of-ai/2026",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-09T12:49:23.605386Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
     }
   ],
   "source_status": {
@@ -624,13 +630,14 @@
     "x": "skipped-unconfigured"
   },
   "warnings": [
-    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: Prompt).",
+    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: perplexity-ai/hydra-1-flash · Hugging Face).",
     "Discovery không có chủ đề vượt ngưỡng.",
+    "Giữ chủ đề cũ 10 AI fails 81-93 CT reports do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ AI cheap do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Search AI rigs do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ State of AI 2026 do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ TableTop-Beamer Atmospheric do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Technical books for learning AI do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ anti-AI motivations do lần chạy này thiếu dữ liệu.",
     "Nguồn suy giảm: grounding=unreachable, reddit=auth-failed."
   ],
   "engine": {
