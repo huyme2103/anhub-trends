@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T06:38:46.378309Z",
+  "generated_at": "2026-12-19T06:15:09.270116Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -9,7 +9,7 @@
       "id": "ai-agents",
       "title": "AI Agents",
       "category": "ai",
-      "summary": "I don't use LLMs much outside of coding. I find their writing wordy and insipid. But they remember details like a steel trap. Take a topic that's tedious and boring and detailed and ask if you've covered all the bases. That has saved me on a few occasions from being too bored or fatigued to remember... READ TFA- The experiment is conducted by KPMG itself. The result of this experiment is the equivalent of 'most of the code in faang today is written by AI'. The task of auditing a business is ext…",
+      "summary": "Brazil's Nubank will provide an MCP server for AI agents",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -17,12 +17,6 @@
         "hackernews"
       ],
       "evidence": [
-        {
-          "title": "AI agents ask better questions than KPMG accountants in audit trial",
-          "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
-          "source": "hackernews",
-          "published_at": "2026-11-18"
-        },
         {
           "title": "Brazil's Nubank will provide an MCP server for AI agents",
           "url": "https://nu-mcp.nubank.com.br/?lang=en",
@@ -60,13 +54,19 @@
           "published_at": "2026-12-12"
         },
         {
+          "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+          "url": "https://cribbinsb.github.io/nanocodec/",
+          "source": "hackernews",
+          "published_at": "2026-12-12"
+        },
+        {
           "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
           "url": "https://github.com/riseandignite/minimail",
           "source": "hackernews",
           "published_at": "2026-12-08"
         }
       ],
-      "researched_at": "2026-12-18T06:38:23.374144Z",
+      "researched_at": "2026-12-19T06:14:39.586942Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -83,8 +83,8 @@
       "title": "AI Coding",
       "category": "ai",
       "summary": "As much as epic seems to like AI coding, they are still failing at the basics. I develop games with them, and know other devs who also do, all of us using AI extensively. None of us use the official unreal engine MCPs and similar tools, because they are simply almost useless. We all run our own, and... Start with fixing basic problems with the engine that show up in almost every game that utilizes it. I think the launch of GTA VI shows the value in having your own engine. I don’t believe that g…",
-      "momentum": "new-this-week",
-      "velocity_score": 234.69,
+      "momentum": null,
+      "velocity_score": null,
       "source_count": 1,
       "sources": [
         "hackernews"
@@ -139,7 +139,7 @@
           "published_at": "2026-12-04"
         }
       ],
-      "researched_at": "2026-12-18T06:38:33.278794Z",
+      "researched_at": "2026-12-19T06:14:51.401427Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -212,7 +212,7 @@
           "published_at": "2026-12-16"
         }
       ],
-      "researched_at": "2026-12-18T06:38:37.638950Z",
+      "researched_at": "2026-12-19T06:14:55.145041Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -243,7 +243,7 @@
           "published_at": "2026-12-02"
         }
       ],
-      "researched_at": "2026-12-18T06:38:39.336867Z",
+      "researched_at": "2026-12-19T06:14:57.574134Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -279,7 +279,7 @@
           "published_at": "2026-12-17"
         }
       ],
-      "researched_at": "2026-12-18T06:38:41.326560Z",
+      "researched_at": "2026-12-19T06:15:00.071136Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -352,7 +352,7 @@
           "published_at": "2026-12-06"
         }
       ],
-      "researched_at": "2026-12-18T06:38:44.749838Z",
+      "researched_at": "2026-12-19T06:15:04.250020Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -395,7 +395,7 @@
           "published_at": "2026-11-27"
         }
       ],
-      "researched_at": "2026-12-18T06:38:46.347094Z",
+      "researched_at": "2026-12-19T06:15:09.234689Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -405,6 +405,32 @@
         "hackernews": "ok",
         "reddit": "auth-failed"
       }
+    },
+    {
+      "id": "discovery-expanding-our-safeguards-on-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 609 native interactions. Expanding our safeguards on AI research",
+      "momentum": "new-this-week",
+      "velocity_score": 913.5,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-19T06:15:09.270116Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
     },
     {
       "id": "discovery-ai-undermines",
