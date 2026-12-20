@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T06:15:09.270116Z",
+  "generated_at": "2026-12-20T06:23:11.412027Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -54,19 +54,19 @@
           "published_at": "2026-12-12"
         },
         {
-          "title": "Show HN: I left AI agents running for 15 days to build a video codec",
-          "url": "https://cribbinsb.github.io/nanocodec/",
-          "source": "hackernews",
-          "published_at": "2026-12-12"
-        },
-        {
           "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
           "url": "https://github.com/riseandignite/minimail",
           "source": "hackernews",
           "published_at": "2026-12-08"
+        },
+        {
+          "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+          "url": "https://cribbinsb.github.io/nanocodec/",
+          "source": "hackernews",
+          "published_at": "2026-12-12"
         }
       ],
-      "researched_at": "2026-12-19T06:14:39.586942Z",
+      "researched_at": "2026-12-20T06:22:51.000497Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -115,12 +115,6 @@
           "published_at": "2026-12-11"
         },
         {
-          "title": "The Superpowers plugin is probably making your AI coding agent worse",
-          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
-          "source": "hackernews",
-          "published_at": "2026-12-13"
-        },
-        {
           "title": "Port your codebase to Rust with AI coding agents",
           "url": "https://github.com/erkamyaman/rust-anything",
           "source": "hackernews",
@@ -137,9 +131,15 @@
           "url": "https://turaen.com/",
           "source": "hackernews",
           "published_at": "2026-12-04"
+        },
+        {
+          "title": "The Superpowers plugin is probably making your AI coding agent worse",
+          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+          "source": "hackernews",
+          "published_at": "2026-12-16"
         }
       ],
-      "researched_at": "2026-12-19T06:14:51.401427Z",
+      "researched_at": "2026-12-20T06:23:00.650597Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -188,10 +188,10 @@
           "published_at": "2026-12-16"
         },
         {
-          "title": "Pete Warden on local AI, open models, voice interfaces, the future of hardware",
-          "url": "https://thedataexchange.media/pete-warden-moonshine/",
+          "title": "Evidence of distillation in AI models' outputs",
+          "url": "https://epoch.ai/publications/evidence-of-distillation",
           "source": "hackernews",
-          "published_at": "2026-11-19"
+          "published_at": "2026-12-18"
         },
         {
           "title": "Anthropic boss says 'we don't know how' AI models work",
@@ -206,13 +206,13 @@
           "published_at": "2026-11-30"
         },
         {
-          "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
-          "url": "https://nostrface.co/",
+          "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+          "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
           "source": "hackernews",
-          "published_at": "2026-12-16"
+          "published_at": "2026-12-08"
         }
       ],
-      "researched_at": "2026-12-19T06:14:55.145041Z",
+      "researched_at": "2026-12-20T06:23:03.766581Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -243,7 +243,7 @@
           "published_at": "2026-12-02"
         }
       ],
-      "researched_at": "2026-12-19T06:14:57.574134Z",
+      "researched_at": "2026-12-20T06:23:05.325815Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -279,7 +279,7 @@
           "published_at": "2026-12-17"
         }
       ],
-      "researched_at": "2026-12-19T06:15:00.071136Z",
+      "researched_at": "2026-12-20T06:23:07.116124Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -295,7 +295,7 @@
       "id": "blender",
       "title": "Blender",
       "category": "blender",
-      "summary": "Scula: 1.2 MB pure-Rust 3D modeling engine, an alternative to headless Blender",
+      "summary": "A 3D engine faster than Blender at modeling written in Anthropic's Rattle",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -303,6 +303,12 @@
         "hackernews"
       ],
       "evidence": [
+        {
+          "title": "A 3D engine faster than Blender at modeling written in Anthropic's Rattle",
+          "url": "https://twitter.com/bndrw88/status/2134160684900602063",
+          "source": "hackernews",
+          "published_at": "2026-12-19"
+        },
         {
           "title": "Scula: 1.2 MB pure-Rust 3D modeling engine, an alternative to headless Blender",
           "url": "https://github.com/wrong-nebula/sculta",
@@ -328,10 +334,10 @@
           "published_at": "2026-12-13"
         },
         {
-          "title": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
-          "url": "https://github.com/wrong-nebula/forma",
+          "title": "Blender-Anything: Film a place on your phone, rebuild it at scale in Blender",
+          "url": "https://github.com/TiElixir/blender-anything",
           "source": "hackernews",
-          "published_at": "2026-12-04"
+          "published_at": "2026-12-18"
         },
         {
           "title": "6.3 Astra Recreated the Original Sutro Baths in Blender",
@@ -340,19 +346,13 @@
           "published_at": "2026-12-11"
         },
         {
-          "title": "Rust rewrite of Blender: ~800x smaller, over 50x faster, 100x less RAM",
-          "url": "https://www.reddit.com/r/aigamedev/comments/1yb7o7a/i_rewrote_blender_to_11mb_in_rust_800x_smaller/",
+          "title": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
+          "url": "https://github.com/wrong-nebula/forma",
           "source": "hackernews",
-          "published_at": "2026-12-03"
-        },
-        {
-          "title": "Making guns in Blender with LLM agents",
-          "url": "https://tomaytotomato.com/making-guns-in-blender/",
-          "source": "hackernews",
-          "published_at": "2026-12-06"
+          "published_at": "2026-12-04"
         }
       ],
-      "researched_at": "2026-12-19T06:15:04.250020Z",
+      "researched_at": "2026-12-20T06:23:10.288253Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -395,7 +395,7 @@
           "published_at": "2026-11-27"
         }
       ],
-      "researched_at": "2026-12-19T06:15:09.234689Z",
+      "researched_at": "2026-12-20T06:23:11.371238Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -426,7 +426,7 @@
         }
       ],
       "researched_at": "2026-12-19T06:15:09.270116Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
@@ -587,58 +587,6 @@
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "game development",
       "research_status": {}
-    },
-    {
-      "id": "discovery-search-ai-rigs",
-      "title": "Search AI rigs",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 538 native interactions. Search smuggling: AI rigs its research to prove its point",
-      "momentum": "new-this-week",
-      "velocity_score": 807.0,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Search AI rigs",
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-12T15:38:29.085172Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-technical-books-for-learning-ai",
-      "title": "Technical books for learning AI",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 406 native interactions. Ask HN: Technical books for learning AI?",
-      "momentum": "new-this-week",
-      "velocity_score": 430.63,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Technical books for learning AI",
-          "url": "https://news.ycombinator.com/item?id=50854831",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-12T15:38:29.085172Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
     }
   ],
   "source_status": {
@@ -657,9 +605,8 @@
     "Giữ chủ đề cũ AI cheap do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ AI undermines do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ Search AI rigs do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Expanding our safeguards on AI research do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ TableTop-Beamer Atmospheric do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ Technical books for learning AI do lần chạy này thiếu dữ liệu.",
     "Nguồn suy giảm: grounding=unreachable, reddit=auth-failed."
   ],
   "engine": {
