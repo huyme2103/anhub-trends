@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T07:18:07.638726Z",
+  "generated_at": "2026-12-22T07:35:39.689548Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -9,20 +9,14 @@
       "id": "ai-agents",
       "title": "AI Agents",
       "category": "ai",
-      "summary": "> Nearly six in 10 (58%) employees surveyed believe checking the work of AI agents will take more effort than simply doing the work themselves, testing the assumption that greater AI use will automatically translate into greater productivity. The survey covered: > The 2026 Work Reimagined Study is b... I heard that Dijkstra went from the idea of verifying programs to the idea of constructing them in a correct form from the start. (I'm not sure where he wrote about that.) (I can attest it is ind…",
-      "momentum": "new-this-week",
-      "velocity_score": 486.0,
+      "summary": "Up, a relatively new bank here in Australia, launched their MCP and I’ve found it to be pretty useful so far. Glad to see other banks doing so the same. As an aside, while I really don’t love the bank’s app, they’ve continually been at the forefront of customer-facing tech features for years now, to... Lots of negative comments here, but I would love if my bank would do the same. Freely access my account with whatever tool I want. I am from Brazil. Nubank is easily our most popular bank today,…",
+      "momentum": null,
+      "velocity_score": null,
       "source_count": 1,
       "sources": [
         "hackernews"
       ],
       "evidence": [
-        {
-          "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-          "source": "hackernews",
-          "published_at": "2026-12-21"
-        },
         {
           "title": "Brazil's Nubank will provide an MCP server for AI agents",
           "url": "https://nu-mcp.nubank.com.br/?lang=en",
@@ -48,14 +42,14 @@
           "published_at": "2026-11-29"
         },
         {
-          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+          "url": "https://cribbinsb.github.io/nanocodec/",
           "source": "hackernews",
           "published_at": "2026-12-12"
         },
         {
-          "title": "Show HN: I left AI agents running for 15 days to build a video codec",
-          "url": "https://cribbinsb.github.io/nanocodec/",
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
           "source": "hackernews",
           "published_at": "2026-12-12"
         },
@@ -64,9 +58,15 @@
           "url": "https://github.com/riseandignite/minimail",
           "source": "hackernews",
           "published_at": "2026-12-08"
+        },
+        {
+          "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+          "source": "hackernews",
+          "published_at": "2026-12-21"
         }
       ],
-      "researched_at": "2026-12-21T07:17:44.811806Z",
+      "researched_at": "2026-12-22T07:34:55.412295Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -109,10 +109,10 @@
           "published_at": "2026-12-11"
         },
         {
-          "title": "Port your codebase to Rust with AI coding agents",
-          "url": "https://github.com/erkamyaman/rust-anything",
+          "title": "Ask HN: What is your AI coding setup now?",
+          "url": "https://news.ycombinator.com/item?id=50890166",
           "source": "hackernews",
-          "published_at": "2026-12-04"
+          "published_at": "2026-12-14"
         },
         {
           "title": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
@@ -139,7 +139,7 @@
           "published_at": "2026-12-04"
         }
       ],
-      "researched_at": "2026-12-21T07:17:54.915711Z",
+      "researched_at": "2026-12-22T07:35:05.577061Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -156,8 +156,8 @@
       "title": "AI Models",
       "category": "ai",
       "summary": "I'm an interventional radiologist. Five years ago (when I was finishing residency), AI couldn't draft a meaningful report for a single radiograph. Today, you can upload a full DICOM to frontier models and get a realistic report. The tests he is doing aren't fair, though. Most radiologists have acces... Correct me if I’m wrong, but typically when we speak about “AI” and “radiology” we mean a specialized non-LLM models which are explicitly trained for this purpose, and IIRC showed good results in…",
-      "momentum": "new-this-week",
-      "velocity_score": 732.0,
+      "momentum": null,
+      "velocity_score": null,
       "source_count": 1,
       "sources": [
         "hackernews"
@@ -188,6 +188,18 @@
           "published_at": "2026-12-11"
         },
         {
+          "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+          "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+          "source": "hackernews",
+          "published_at": "2026-12-21"
+        },
+        {
+          "title": "Epic Games prohibits AI models to train on their content",
+          "url": "https://legal.epicgames.com/epicgames/tos/preview",
+          "source": "hackernews",
+          "published_at": "2026-12-21"
+        },
+        {
           "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
           "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
           "source": "hackernews",
@@ -198,21 +210,9 @@
           "url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo",
           "source": "hackernews",
           "published_at": "2026-12-14"
-        },
-        {
-          "title": "Compare AI models side by side in a spreadsheet format",
-          "url": "https://gentable.ai/",
-          "source": "hackernews",
-          "published_at": "2026-11-30"
-        },
-        {
-          "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
-          "url": "https://nostrface.co/",
-          "source": "hackernews",
-          "published_at": "2026-12-16"
         }
       ],
-      "researched_at": "2026-12-21T07:17:58.472226Z",
+      "researched_at": "2026-12-22T07:35:11.849088Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -243,7 +243,7 @@
           "published_at": "2026-12-02"
         }
       ],
-      "researched_at": "2026-12-21T07:17:59.927163Z",
+      "researched_at": "2026-12-22T07:35:17.572424Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -279,7 +279,7 @@
           "published_at": "2026-12-17"
         }
       ],
-      "researched_at": "2026-12-21T07:18:02.169872Z",
+      "researched_at": "2026-12-22T07:35:29.162896Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -340,19 +340,19 @@
           "published_at": "2026-12-13"
         },
         {
+          "title": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
+          "url": "https://github.com/lordamdal/davinci3d",
+          "source": "hackernews",
+          "published_at": "2026-12-21"
+        },
+        {
           "title": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
           "url": "https://github.com/wrong-nebula/forma",
           "source": "hackernews",
           "published_at": "2026-12-04"
-        },
-        {
-          "title": "6.3 Astra Recreated the Original Sutro Baths in Blender",
-          "url": "https://twitter.com/sharifshameem/status/2131470229683548483",
-          "source": "hackernews",
-          "published_at": "2026-12-11"
         }
       ],
-      "researched_at": "2026-12-21T07:18:06.316808Z",
+      "researched_at": "2026-12-22T07:35:37.205949Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -368,7 +368,7 @@
       "id": "game-dev-tools",
       "title": "Game Development Tools",
       "category": "tools",
-      "summary": "Cute. Back in 2004, Jeri Ellsworth made a commercial product like that. It had 30 games for the Commodore 64 built into a joystick, with analog video out.[1] It's time for a later version, for people who don't want to go all the way back to the C-64. She had a really nice take on tabletop VR, but t... Love it! One thing that I would change, is to have a main menu and not insta-load. Why? Cause the waiting, the sound, the boot animations is a gaming experience itself. I still remember every cons…",
+      "summary": "The next generation of game development",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -377,16 +377,22 @@
       ],
       "evidence": [
         {
+          "title": "The next generation of game development",
+          "url": "https://openai.com/index/next-generation-game-development/",
+          "source": "hackernews",
+          "published_at": "2026-12-21"
+        },
+        {
           "title": "Show HN: I built a retro game console for my kids",
           "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
           "source": "hackernews",
           "published_at": "2026-12-10"
         },
         {
-          "title": "So, I rewrote my game in C3",
-          "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+          "title": "Indie dev quits game development after $11 ChatGPT clone copies work",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
           "source": "hackernews",
-          "published_at": "2026-11-27"
+          "published_at": "2026-12-21"
         },
         {
           "title": "Tiny Hat – Linux distro for retro game development",
@@ -395,7 +401,7 @@
           "published_at": "2026-11-27"
         }
       ],
-      "researched_at": "2026-12-21T07:18:07.609470Z",
+      "researched_at": "2026-12-22T07:35:39.663255Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -405,6 +411,58 @@
         "hackernews": "ok",
         "reddit": "auth-failed"
       }
+    },
+    {
+      "id": "discovery-upload-llm",
+      "title": "Upload LLM",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 898 native interactions. Upload your agent logs to accelerate open-source LLM research",
+      "momentum": "new-this-week",
+      "velocity_score": 952.47,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Upload LLM",
+          "url": "https://commontraces.org/",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-22T07:35:39.689548Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI agents",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-4k-windows",
+      "title": "4k Windows",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 392 native interactions. 4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "momentum": "new-this-week",
+      "velocity_score": 415.78,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "4k Windows",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-22T07:35:39.689548Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI agents",
+      "research_status": {}
     },
     {
       "id": "discovery-openai-halts-ai",
@@ -426,7 +484,7 @@
         }
       ],
       "researched_at": "2026-12-21T07:18:07.638726Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI agents",
@@ -452,7 +510,7 @@
         }
       ],
       "researched_at": "2026-12-21T07:18:07.638726Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
@@ -630,7 +688,9 @@
     "Giữ chủ đề cũ AI cheap do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ AI undermines do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Anthropic Endgame AI Guardrails Enforced Law do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Expanding our safeguards on AI research do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ OpenAI halts AI do lần chạy này thiếu dữ liệu.",
     "Nguồn suy giảm: grounding=unreachable, reddit=auth-failed."
   ],
   "engine": {
