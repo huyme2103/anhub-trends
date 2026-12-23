@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T07:35:39.689548Z",
+  "generated_at": "2026-12-23T07:17:55.824986Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -66,7 +66,7 @@
           "published_at": "2026-12-21"
         }
       ],
-      "researched_at": "2026-12-22T07:34:55.412295Z",
+      "researched_at": "2026-12-23T07:17:30.728064Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -103,16 +103,22 @@
           "published_at": "2026-12-11"
         },
         {
+          "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
+          "url": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
+          "source": "hackernews",
+          "published_at": "2026-12-16"
+        },
+        {
           "title": "Proton Lumo Code and API: Private AI for Coding and Building",
           "url": "https://proton.me/blog/lumo-code-api",
           "source": "hackernews",
           "published_at": "2026-12-11"
         },
         {
-          "title": "Ask HN: What is your AI coding setup now?",
-          "url": "https://news.ycombinator.com/item?id=50890166",
+          "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+          "url": "https://ai-arena.dev",
           "source": "hackernews",
-          "published_at": "2026-12-14"
+          "published_at": "2026-12-22"
         },
         {
           "title": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
@@ -131,15 +137,9 @@
           "url": "https://www.mjanssen.nl/devbeacon/",
           "source": "hackernews",
           "published_at": "2026-12-14"
-        },
-        {
-          "title": "Show HN: Turaen / Local-first AI coding workspace for Windows",
-          "url": "https://turaen.com/",
-          "source": "hackernews",
-          "published_at": "2026-12-04"
         }
       ],
-      "researched_at": "2026-12-22T07:35:05.577061Z",
+      "researched_at": "2026-12-23T07:17:41.287176Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -212,7 +212,7 @@
           "published_at": "2026-12-14"
         }
       ],
-      "researched_at": "2026-12-22T07:35:11.849088Z",
+      "researched_at": "2026-12-23T07:17:45.229170Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -243,7 +243,7 @@
           "published_at": "2026-12-02"
         }
       ],
-      "researched_at": "2026-12-22T07:35:17.572424Z",
+      "researched_at": "2026-12-23T07:17:47.851228Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -279,7 +279,7 @@
           "published_at": "2026-12-17"
         }
       ],
-      "researched_at": "2026-12-22T07:35:29.162896Z",
+      "researched_at": "2026-12-23T07:17:50.068525Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -328,6 +328,12 @@
           "published_at": "2026-11-28"
         },
         {
+          "title": "Kosmic Kidnap – Made in Blender over 4 years",
+          "url": "https://b3ta.com/links/1635634",
+          "source": "hackernews",
+          "published_at": "2026-12-22"
+        },
+        {
           "title": "TiElixir/blender-anything: Film a place on your phone, get it back in Blender",
           "url": "https://github.com/TiElixir/blender-anything",
           "source": "hackernews",
@@ -344,15 +350,9 @@
           "url": "https://github.com/lordamdal/davinci3d",
           "source": "hackernews",
           "published_at": "2026-12-21"
-        },
-        {
-          "title": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
-          "url": "https://github.com/wrong-nebula/forma",
-          "source": "hackernews",
-          "published_at": "2026-12-04"
         }
       ],
-      "researched_at": "2026-12-22T07:35:37.205949Z",
+      "researched_at": "2026-12-23T07:17:53.983405Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -383,16 +383,16 @@
           "published_at": "2026-12-21"
         },
         {
-          "title": "Show HN: I built a retro game console for my kids",
-          "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-          "source": "hackernews",
-          "published_at": "2026-12-10"
-        },
-        {
           "title": "Indie dev quits game development after $11 ChatGPT clone copies work",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
           "source": "hackernews",
           "published_at": "2026-12-21"
+        },
+        {
+          "title": "Show HN: I built a retro game console for my kids",
+          "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+          "source": "hackernews",
+          "published_at": "2026-12-10"
         },
         {
           "title": "Tiny Hat – Linux distro for retro game development",
@@ -401,7 +401,7 @@
           "published_at": "2026-11-27"
         }
       ],
-      "researched_at": "2026-12-22T07:35:39.663255Z",
+      "researched_at": "2026-12-23T07:17:55.791615Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -411,6 +411,58 @@
         "hackernews": "ok",
         "reddit": "auth-failed"
       }
+    },
+    {
+      "id": "discovery-mistral-discovery-frontier-ai",
+      "title": "Mistral Discovery Frontier AI",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 1,745 native interactions. Mistral Discovery: Frontier AI in the hands of scientists",
+      "momentum": "new-this-week",
+      "velocity_score": 1850.85,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Mistral Discovery Frontier AI",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-23T07:17:55.824986Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-cloudflare-responsible-ai-llms",
+      "title": "Cloudflare Responsible AI LLMs",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 444 native interactions. Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "momentum": "new-this-week",
+      "velocity_score": 666.0,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Cloudflare Responsible AI LLMs",
+          "url": "https://news.ycombinator.com/item?id=51016411",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-23T07:17:55.824986Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
     },
     {
       "id": "discovery-upload-llm",
@@ -432,7 +484,7 @@
         }
       ],
       "researched_at": "2026-12-22T07:35:39.689548Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI agents",
@@ -458,7 +510,7 @@
         }
       ],
       "researched_at": "2026-12-22T07:35:39.689548Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI agents",
@@ -682,8 +734,10 @@
     "x": "skipped-unconfigured"
   },
   "warnings": [
+    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: LLMs).",
     "Discovery không có chủ đề vượt ngưỡng.",
     "Giữ chủ đề cũ 10 AI fails 81-93 CT reports do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ 4k Windows do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ 80 AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ AI cheap do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ AI do lần chạy này thiếu dữ liệu.",
@@ -691,6 +745,7 @@
     "Giữ chủ đề cũ Anthropic Endgame AI Guardrails Enforced Law do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Expanding our safeguards on AI research do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ OpenAI halts AI do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Upload LLM do lần chạy này thiếu dữ liệu.",
     "Nguồn suy giảm: grounding=unreachable, reddit=auth-failed."
   ],
   "engine": {
