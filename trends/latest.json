@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T07:17:55.824986Z",
+  "generated_at": "2026-12-24T07:28:45.870709Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -9,7 +9,7 @@
       "id": "ai-agents",
       "title": "AI Agents",
       "category": "ai",
-      "summary": "Up, a relatively new bank here in Australia, launched their MCP and I’ve found it to be pretty useful so far. Glad to see other banks doing so the same. As an aside, while I really don’t love the bank’s app, they’ve continually been at the forefront of customer-facing tech features for years now, to... Lots of negative comments here, but I would love if my bank would do the same. Freely access my account with whatever tool I want. I am from Brazil. Nubank is easily our most popular bank today,…",
+      "summary": "It's surprising to me how little has changed since I wrote this post, which covers both gVisor and Firecracker directly: https://fly.io/blog/sandboxing-and-workload-isolation/ In a nutshell: gVisor (in its most common deployment mode) exposes more of a shared kernel to multitenant workloads (it's es... I started dabbling with microvms and gVisor to sandbox agents [1]. I've been baby-sitting an extensive test suite that does hundreds of container creation/destroy on multiple runtimes (runc, gVis…",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -17,6 +17,18 @@
         "hackernews"
       ],
       "evidence": [
+        {
+          "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "source": "hackernews",
+          "published_at": "2026-12-23"
+        },
+        {
+          "title": "Anthropic's \"shadow company\" of AI agents",
+          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+          "source": "hackernews",
+          "published_at": "2026-12-23"
+        },
         {
           "title": "Brazil's Nubank will provide an MCP server for AI agents",
           "url": "https://nu-mcp.nubank.com.br/?lang=en",
@@ -52,21 +64,9 @@
           "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
           "source": "hackernews",
           "published_at": "2026-12-12"
-        },
-        {
-          "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-          "url": "https://github.com/riseandignite/minimail",
-          "source": "hackernews",
-          "published_at": "2026-12-08"
-        },
-        {
-          "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
-          "source": "hackernews",
-          "published_at": "2026-12-21"
         }
       ],
-      "researched_at": "2026-12-23T07:17:30.728064Z",
+      "researched_at": "2026-12-24T07:28:10.026973Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -103,12 +103,6 @@
           "published_at": "2026-12-11"
         },
         {
-          "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
-          "url": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
-          "source": "hackernews",
-          "published_at": "2026-12-16"
-        },
-        {
           "title": "Proton Lumo Code and API: Private AI for Coding and Building",
           "url": "https://proton.me/blog/lumo-code-api",
           "source": "hackernews",
@@ -121,6 +115,18 @@
           "published_at": "2026-12-22"
         },
         {
+          "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
+          "url": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
+          "source": "hackernews",
+          "published_at": "2026-12-16"
+        },
+        {
+          "title": "Port your codebase to Rust with AI coding agents",
+          "url": "https://github.com/erkamyaman/rust-anything",
+          "source": "hackernews",
+          "published_at": "2026-12-04"
+        },
+        {
           "title": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
           "url": "https://github.com/Muxlio/muxlio",
           "source": "hackernews",
@@ -131,15 +137,9 @@
           "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
           "source": "hackernews",
           "published_at": "2026-12-16"
-        },
-        {
-          "title": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
-          "url": "https://www.mjanssen.nl/devbeacon/",
-          "source": "hackernews",
-          "published_at": "2026-12-14"
         }
       ],
-      "researched_at": "2026-12-23T07:17:41.287176Z",
+      "researched_at": "2026-12-24T07:28:20.063586Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -212,7 +212,7 @@
           "published_at": "2026-12-14"
         }
       ],
-      "researched_at": "2026-12-23T07:17:45.229170Z",
+      "researched_at": "2026-12-24T07:28:35.819307Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -243,7 +243,7 @@
           "published_at": "2026-12-02"
         }
       ],
-      "researched_at": "2026-12-23T07:17:47.851228Z",
+      "researched_at": "2026-12-24T07:28:37.640538Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -279,7 +279,7 @@
           "published_at": "2026-12-17"
         }
       ],
-      "researched_at": "2026-12-23T07:17:50.068525Z",
+      "researched_at": "2026-12-24T07:28:40.005736Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -340,19 +340,19 @@
           "published_at": "2026-12-20"
         },
         {
-          "title": "Show HN: Four – a 60s anime horror short, every frame made by Python in Blender",
-          "url": "https://github.com/apoorvdarshan/compilm/tree/main/films/four",
-          "source": "hackernews",
-          "published_at": "2026-12-13"
-        },
-        {
           "title": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
           "url": "https://github.com/lordamdal/davinci3d",
           "source": "hackernews",
           "published_at": "2026-12-21"
+        },
+        {
+          "title": "Show HN: Four – a 60s anime horror short, every frame made by Python in Blender",
+          "url": "https://github.com/apoorvdarshan/compilm/tree/main/films/four",
+          "source": "hackernews",
+          "published_at": "2026-12-13"
         }
       ],
-      "researched_at": "2026-12-23T07:17:53.983405Z",
+      "researched_at": "2026-12-24T07:28:44.020347Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -401,7 +401,7 @@
           "published_at": "2026-11-27"
         }
       ],
-      "researched_at": "2026-12-23T07:17:55.791615Z",
+      "researched_at": "2026-12-24T07:28:45.835908Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -411,6 +411,58 @@
         "hackernews": "ok",
         "reddit": "auth-failed"
       }
+    },
+    {
+      "id": "discovery-firecracker-gvisor-ai-agent-sandboxes",
+      "title": "Firecracker GVisor AI Agent Sandboxes",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 233 native interactions. Firecracker vs. GVisor for AI Agent Sandboxes",
+      "momentum": "new-this-week",
+      "velocity_score": 247.13,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Firecracker GVisor AI Agent Sandboxes",
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-24T07:28:45.870709Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI agents",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-tracking-hn-ai-labs",
+      "title": "Tracking HN AI labs",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 604 native interactions. Show HN: Tracking HN sentiment on AI labs and their models",
+      "momentum": "new-this-week",
+      "velocity_score": 640.64,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Tracking HN AI labs",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-24T07:28:45.870709Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
     },
     {
       "id": "discovery-mistral-discovery-frontier-ai",
@@ -432,7 +484,7 @@
         }
       ],
       "researched_at": "2026-12-23T07:17:55.824986Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
@@ -458,7 +510,7 @@
         }
       ],
       "researched_at": "2026-12-23T07:17:55.824986Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
@@ -593,136 +645,6 @@
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
       "research_status": {}
-    },
-    {
-      "id": "discovery-ai-undermines",
-      "title": "AI undermines",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 661 native interactions. AI undermines decades of research on effective problem solving",
-      "momentum": "new-this-week",
-      "velocity_score": 701.1,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "AI undermines",
-          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-17T07:20:32.245930Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-80-ai",
-      "title": "80 AI",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 307 native interactions. Show HN: I'm 80 and built a wisdom playground with AI",
-      "momentum": "new-this-week",
-      "velocity_score": 325.62,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "80 AI",
-          "url": "https://wisdomtable.ai/",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-17T07:20:32.245930Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-ai",
-      "title": "AI",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 455 native interactions. AI attack tools are making margin calls on tech debt",
-      "momentum": "new-this-week",
-      "velocity_score": 682.5,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "AI",
-          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-16T12:27:31.601551Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-ai-cheap",
-      "title": "AI cheap",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 606 native interactions. AI was cheap until we couldn't work without it",
-      "momentum": "new-this-week",
-      "velocity_score": 642.76,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "AI cheap",
-          "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-16T12:27:31.601551Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-10-ai-fails-81-93-ct-reports",
-      "title": "10 AI fails 81-93 CT reports",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 284 native interactions. 10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "momentum": "new-this-week",
-      "velocity_score": 426.0,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "10 AI fails 81-93 CT reports",
-          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-16T12:27:31.601551Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
     }
   ],
   "source_status": {
@@ -734,16 +656,12 @@
     "x": "skipped-unconfigured"
   },
   "warnings": [
-    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: LLMs).",
     "Discovery không có chủ đề vượt ngưỡng.",
-    "Giữ chủ đề cũ 10 AI fails 81-93 CT reports do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ 4k Windows do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ 80 AI do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ AI cheap do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ AI do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ AI undermines do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Anthropic Endgame AI Guardrails Enforced Law do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Cloudflare Responsible AI LLMs do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Expanding our safeguards on AI research do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Mistral Discovery Frontier AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ OpenAI halts AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Upload LLM do lần chạy này thiếu dữ liệu.",
     "Nguồn suy giảm: grounding=unreachable, reddit=auth-failed."
