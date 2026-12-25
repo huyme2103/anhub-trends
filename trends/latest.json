@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T07:28:45.870709Z",
+  "generated_at": "2026-12-25T07:42:07.381544Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -66,7 +66,7 @@
           "published_at": "2026-12-12"
         }
       ],
-      "researched_at": "2026-12-24T07:28:10.026973Z",
+      "researched_at": "2026-12-25T07:41:22.121442Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -97,16 +97,22 @@
           "published_at": "2026-11-27"
         },
         {
+          "title": "Terence Tao warns about AI coding",
+          "url": "https://digg.com/ai/xfwo2pye",
+          "source": "hackernews",
+          "published_at": "2026-12-24"
+        },
+        {
           "title": "pi_agent_rust – Native AI coding agent CLI written in Rust",
           "url": "https://github.com/Dicklesworthstone/pi_agent_rust",
           "source": "hackernews",
           "published_at": "2026-12-11"
         },
         {
-          "title": "Proton Lumo Code and API: Private AI for Coding and Building",
-          "url": "https://proton.me/blog/lumo-code-api",
+          "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
+          "url": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
           "source": "hackernews",
-          "published_at": "2026-12-11"
+          "published_at": "2026-12-16"
         },
         {
           "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
@@ -115,10 +121,10 @@
           "published_at": "2026-12-22"
         },
         {
-          "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
-          "url": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
+          "title": "Proton Lumo Code and API: Private AI for Coding and Building",
+          "url": "https://proton.me/blog/lumo-code-api",
           "source": "hackernews",
-          "published_at": "2026-12-16"
+          "published_at": "2026-12-11"
         },
         {
           "title": "Port your codebase to Rust with AI coding agents",
@@ -131,15 +137,9 @@
           "url": "https://github.com/Muxlio/muxlio",
           "source": "hackernews",
           "published_at": "2026-12-17"
-        },
-        {
-          "title": "The Superpowers plugin is probably making your AI coding agent worse",
-          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
-          "source": "hackernews",
-          "published_at": "2026-12-16"
         }
       ],
-      "researched_at": "2026-12-24T07:28:20.063586Z",
+      "researched_at": "2026-12-25T07:41:38.453676Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -155,7 +155,7 @@
       "id": "ai-models",
       "title": "AI Models",
       "category": "ai",
-      "summary": "I'm an interventional radiologist. Five years ago (when I was finishing residency), AI couldn't draft a meaningful report for a single radiograph. Today, you can upload a full DICOM to frontier models and get a realistic report. The tests he is doing aren't fair, though. Most radiologists have acces... Correct me if I’m wrong, but typically when we speak about “AI” and “radiology” we mean a specialized non-LLM models which are explicitly trained for this purpose, and IIRC showed good results in…",
+      "summary": "Are radiologists out of a job? I tested 8 AI models to find out",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -206,13 +206,13 @@
           "published_at": "2026-12-16"
         },
         {
-          "title": "Anthropic boss says 'we don't know how' AI models work",
-          "url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo",
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
           "source": "hackernews",
-          "published_at": "2026-12-14"
+          "published_at": "2026-12-24"
         }
       ],
-      "researched_at": "2026-12-24T07:28:35.819307Z",
+      "researched_at": "2026-12-25T07:41:54.361607Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -243,7 +243,7 @@
           "published_at": "2026-12-02"
         }
       ],
-      "researched_at": "2026-12-24T07:28:37.640538Z",
+      "researched_at": "2026-12-25T07:41:57.241088Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -273,13 +273,19 @@
           "published_at": "2026-12-11"
         },
         {
+          "title": "An open-source port of Unity 6.0",
+          "url": "https://github.com/ShayperCool/unbound",
+          "source": "hackernews",
+          "published_at": "2026-12-24"
+        },
+        {
           "title": "Unity Catalog: Open, Multimodal Catalog for Data, AI and Context",
           "url": "https://github.com/unitycatalog/unitycatalog",
           "source": "hackernews",
           "published_at": "2026-12-17"
         }
       ],
-      "researched_at": "2026-12-24T07:28:40.005736Z",
+      "researched_at": "2026-12-25T07:42:00.439445Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -352,7 +358,7 @@
           "published_at": "2026-12-13"
         }
       ],
-      "researched_at": "2026-12-24T07:28:44.020347Z",
+      "researched_at": "2026-12-25T07:42:04.142341Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -401,7 +407,7 @@
           "published_at": "2026-11-27"
         }
       ],
-      "researched_at": "2026-12-24T07:28:45.835908Z",
+      "researched_at": "2026-12-25T07:42:07.345461Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -411,6 +417,84 @@
         "hackernews": "ok",
         "reddit": "auth-failed"
       }
+    },
+    {
+      "id": "discovery-5-3-berlin-wall-3d-1984",
+      "title": "5.3 Berlin Wall 3D 1984",
+      "category": "blender",
+      "summary": "1 listing item on hackernews generated 345 native interactions. Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "momentum": "new-this-week",
+      "velocity_score": 365.93,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "5.3 Berlin Wall 3D 1984",
+          "url": "https://mackgrenfell.com/berlin-wall",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-25T07:42:07.381544Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "3D graphics",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-jensen-huang-nvidia-ai",
+      "title": "Jensen Huang Nvidia AI",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 1,892 native interactions. Jensen Huang says Nvidia will now be a frontier AI model company",
+      "momentum": "new-this-week",
+      "velocity_score": 2006.77,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Jensen Huang Nvidia AI",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-25T07:42:07.381544Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-open-source-ai-washington",
+      "title": "Open-source AI Washington",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 1,921 native interactions. Open-source AI backers are organizing for a Washington fight",
+      "momentum": "new-this-week",
+      "velocity_score": 1663.63,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Open-source AI Washington",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-25T07:42:07.381544Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
     },
     {
       "id": "discovery-firecracker-gvisor-ai-agent-sandboxes",
@@ -432,7 +516,7 @@
         }
       ],
       "researched_at": "2026-12-24T07:28:45.870709Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI agents",
@@ -458,7 +542,7 @@
         }
       ],
       "researched_at": "2026-12-24T07:28:45.870709Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
@@ -656,13 +740,17 @@
     "x": "skipped-unconfigured"
   },
   "warnings": [
+    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: Mind 100 AI agents MCP CLI).",
+    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: live commentator for my kids table).",
     "Discovery không có chủ đề vượt ngưỡng.",
     "Giữ chủ đề cũ 4k Windows do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Anthropic Endgame AI Guardrails Enforced Law do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Cloudflare Responsible AI LLMs do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Expanding our safeguards on AI research do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Firecracker GVisor AI Agent Sandboxes do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Mistral Discovery Frontier AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ OpenAI halts AI do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Tracking HN AI labs do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Upload LLM do lần chạy này thiếu dữ liệu.",
     "Nguồn suy giảm: grounding=unreachable, reddit=auth-failed."
   ],
