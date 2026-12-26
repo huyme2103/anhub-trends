@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T07:42:07.381544Z",
+  "generated_at": "2026-12-26T07:19:00.030259Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -66,7 +66,7 @@
           "published_at": "2026-12-12"
         }
       ],
-      "researched_at": "2026-12-25T07:41:22.121442Z",
+      "researched_at": "2026-12-26T07:18:26.695407Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -115,16 +115,16 @@
           "published_at": "2026-12-16"
         },
         {
-          "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
-          "url": "https://ai-arena.dev",
-          "source": "hackernews",
-          "published_at": "2026-12-22"
-        },
-        {
           "title": "Proton Lumo Code and API: Private AI for Coding and Building",
           "url": "https://proton.me/blog/lumo-code-api",
           "source": "hackernews",
           "published_at": "2026-12-11"
+        },
+        {
+          "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+          "url": "https://ai-arena.dev",
+          "source": "hackernews",
+          "published_at": "2026-12-22"
         },
         {
           "title": "Port your codebase to Rust with AI coding agents",
@@ -139,7 +139,7 @@
           "published_at": "2026-12-17"
         }
       ],
-      "researched_at": "2026-12-25T07:41:38.453676Z",
+      "researched_at": "2026-12-26T07:18:36.822782Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -155,7 +155,7 @@
       "id": "ai-models",
       "title": "AI Models",
       "category": "ai",
-      "summary": "Are radiologists out of a job? I tested 8 AI models to find out",
+      "summary": "“Rather than selling the product, we’re essentially going to be renting the product,” Huang said of chips wherever end-use questions exist Wow - he's using the new market & regulatory demand of tracking chips to justify a switch to subscription model ie hardware as a service. I don't know how that w... On one hand I am glad OpenAI and Anthropic will face more competition. On the other hand, it seems Nvidia will compete with their existing customers, and that didn't end well for 3dfx, they ended…",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -163,6 +163,12 @@
         "hackernews"
       ],
       "evidence": [
+        {
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "source": "hackernews",
+          "published_at": "2026-12-24"
+        },
         {
           "title": "Are radiologists out of a job? I tested 8 AI models to find out",
           "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
@@ -204,15 +210,9 @@
           "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
           "source": "hackernews",
           "published_at": "2026-12-16"
-        },
-        {
-          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-          "source": "hackernews",
-          "published_at": "2026-12-24"
         }
       ],
-      "researched_at": "2026-12-25T07:41:54.361607Z",
+      "researched_at": "2026-12-26T07:18:50.219878Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -243,7 +243,7 @@
           "published_at": "2026-12-02"
         }
       ],
-      "researched_at": "2026-12-25T07:41:57.241088Z",
+      "researched_at": "2026-12-26T07:18:52.171005Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -285,7 +285,7 @@
           "published_at": "2026-12-17"
         }
       ],
-      "researched_at": "2026-12-25T07:42:00.439445Z",
+      "researched_at": "2026-12-26T07:18:54.359244Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -358,7 +358,7 @@
           "published_at": "2026-12-13"
         }
       ],
-      "researched_at": "2026-12-25T07:42:04.142341Z",
+      "researched_at": "2026-12-26T07:18:58.134520Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -407,7 +407,7 @@
           "published_at": "2026-11-27"
         }
       ],
-      "researched_at": "2026-12-25T07:42:07.345461Z",
+      "researched_at": "2026-12-26T07:18:59.990805Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -417,6 +417,32 @@
         "hackernews": "ok",
         "reddit": "auth-failed"
       }
+    },
+    {
+      "id": "discovery-open-source-ai-washington",
+      "title": "Open-source AI Washington",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 2,605 native interactions. Open-source AI backers are organizing for a Washington fight",
+      "momentum": "new-this-week",
+      "velocity_score": 1953.75,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Open-source AI Washington",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-26T07:19:00.030259Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
     },
     {
       "id": "discovery-5-3-berlin-wall-3d-1984",
@@ -438,7 +464,7 @@
         }
       ],
       "researched_at": "2026-12-25T07:42:07.381544Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "3D graphics",
@@ -464,33 +490,7 @@
         }
       ],
       "researched_at": "2026-12-25T07:42:07.381544Z",
-      "coverage": "discovery",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-open-source-ai-washington",
-      "title": "Open-source AI Washington",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 1,921 native interactions. Open-source AI backers are organizing for a Washington fight",
-      "momentum": "new-this-week",
-      "velocity_score": 1663.63,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Open-source AI Washington",
-          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-25T07:42:07.381544Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
@@ -703,32 +703,6 @@
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
       "research_status": {}
-    },
-    {
-      "id": "discovery-expanding-our-safeguards-on-ai-research",
-      "title": "Expanding our safeguards on AI research",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 609 native interactions. Expanding our safeguards on AI research",
-      "momentum": "new-this-week",
-      "velocity_score": 913.5,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Expanding our safeguards on AI research",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-19T06:15:09.270116Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
     }
   ],
   "source_status": {
@@ -740,14 +714,13 @@
     "x": "skipped-unconfigured"
   },
   "warnings": [
-    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: Mind 100 AI agents MCP CLI).",
-    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: live commentator for my kids table).",
     "Discovery không có chủ đề vượt ngưỡng.",
     "Giữ chủ đề cũ 4k Windows do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ 5.3 Berlin Wall 3D 1984 do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Anthropic Endgame AI Guardrails Enforced Law do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Cloudflare Responsible AI LLMs do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ Expanding our safeguards on AI research do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Firecracker GVisor AI Agent Sandboxes do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Jensen Huang Nvidia AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Mistral Discovery Frontier AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ OpenAI halts AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Tracking HN AI labs do lần chạy này thiếu dữ liệu.",
