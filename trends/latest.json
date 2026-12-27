@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T07:19:00.030259Z",
+  "generated_at": "2026-12-27T07:19:00.355361Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -42,10 +42,10 @@
           "published_at": "2026-12-13"
         },
         {
-          "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-          "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+          "title": "OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'",
+          "url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
           "source": "hackernews",
-          "published_at": "2026-11-26"
+          "published_at": "2026-12-21"
         },
         {
           "title": "Crowdsourcing AI Agents to Solve P Equals NP",
@@ -66,7 +66,7 @@
           "published_at": "2026-12-12"
         }
       ],
-      "researched_at": "2026-12-26T07:18:26.695407Z",
+      "researched_at": "2026-12-27T07:18:27.944685Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -139,7 +139,7 @@
           "published_at": "2026-12-17"
         }
       ],
-      "researched_at": "2026-12-26T07:18:36.822782Z",
+      "researched_at": "2026-12-27T07:18:38.700062Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -188,6 +188,12 @@
           "published_at": "2026-12-11"
         },
         {
+          "title": "US bill would require identity checks to download certain AI models",
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "source": "hackernews",
+          "published_at": "2026-12-26"
+        },
+        {
           "title": "OpenFace – A permanent archive for open-source AI models",
           "url": "https://openface.co/",
           "source": "hackernews",
@@ -204,15 +210,9 @@
           "url": "https://legal.epicgames.com/epicgames/tos/preview",
           "source": "hackernews",
           "published_at": "2026-12-21"
-        },
-        {
-          "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-          "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-          "source": "hackernews",
-          "published_at": "2026-12-16"
         }
       ],
-      "researched_at": "2026-12-26T07:18:50.219878Z",
+      "researched_at": "2026-12-27T07:18:44.465221Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -243,7 +243,7 @@
           "published_at": "2026-12-02"
         }
       ],
-      "researched_at": "2026-12-26T07:18:52.171005Z",
+      "researched_at": "2026-12-27T07:18:47.533388Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -285,7 +285,7 @@
           "published_at": "2026-12-17"
         }
       ],
-      "researched_at": "2026-12-26T07:18:54.359244Z",
+      "researched_at": "2026-12-27T07:18:51.158167Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -358,7 +358,7 @@
           "published_at": "2026-12-13"
         }
       ],
-      "researched_at": "2026-12-26T07:18:58.134520Z",
+      "researched_at": "2026-12-27T07:18:57.288020Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -407,7 +407,7 @@
           "published_at": "2026-11-27"
         }
       ],
-      "researched_at": "2026-12-26T07:18:59.990805Z",
+      "researched_at": "2026-12-27T07:19:00.309622Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -422,9 +422,9 @@
       "id": "discovery-open-source-ai-washington",
       "title": "Open-source AI Washington",
       "category": "ai",
-      "summary": "1 listing item on hackernews generated 2,605 native interactions. Open-source AI backers are organizing for a Washington fight",
+      "summary": "1 listing item on hackernews generated 2,735 native interactions. Open-source AI backers are organizing for a Washington fight",
       "momentum": "new-this-week",
-      "velocity_score": 1953.75,
+      "velocity_score": 1834.69,
       "source_count": 1,
       "sources": [
         "hackernews"
@@ -437,7 +437,33 @@
           "published_at": null
         }
       ],
-      "researched_at": "2026-12-26T07:19:00.030259Z",
+      "researched_at": "2026-12-27T07:19:00.355361Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-frontier-ai-11-months",
+      "title": "Frontier AI 11 months",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 1,340 native interactions. Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "momentum": "new-this-week",
+      "velocity_score": 1421.28,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Frontier AI 11 months",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-27T07:19:00.355361Z",
       "coverage": "discovery",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -714,6 +740,7 @@
     "x": "skipped-unconfigured"
   },
   "warnings": [
+    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: Dither).",
     "Discovery không có chủ đề vượt ngưỡng.",
     "Giữ chủ đề cũ 4k Windows do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ 5.3 Berlin Wall 3D 1984 do lần chạy này thiếu dữ liệu.",
