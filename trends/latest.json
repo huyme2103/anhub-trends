@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T07:19:00.355361Z",
+  "generated_at": "2026-12-28T08:10:08.598644Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -66,7 +66,7 @@
           "published_at": "2026-12-12"
         }
       ],
-      "researched_at": "2026-12-27T07:18:27.944685Z",
+      "researched_at": "2026-12-28T08:09:37.390416Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -82,7 +82,7 @@
       "id": "ai-coding",
       "title": "AI Coding",
       "category": "ai",
-      "summary": "Newb here. So if it's a harness I assume it replaces something like Claude Code. Meaning it has tools? Where is the documentation of all the tools it has? That would have seemed like the number one feature for me, but when I read the Github page I have no idea what this can do over using Claude Code... Previously: https://news.ycombinator.com/item?id=50315226 A 5mb binary for windows? Wow I'm looking forward to try this!",
+      "summary": "Terence Tao warns about AI coding",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -90,12 +90,6 @@
         "hackernews"
       ],
       "evidence": [
-        {
-          "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-          "url": "https://github.com/skeeto/prospero",
-          "source": "hackernews",
-          "published_at": "2026-11-27"
-        },
         {
           "title": "Terence Tao warns about AI coding",
           "url": "https://digg.com/ai/xfwo2pye",
@@ -115,31 +109,37 @@
           "published_at": "2026-12-16"
         },
         {
-          "title": "Proton Lumo Code and API: Private AI for Coding and Building",
-          "url": "https://proton.me/blog/lumo-code-api",
-          "source": "hackernews",
-          "published_at": "2026-12-11"
-        },
-        {
           "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
           "url": "https://ai-arena.dev",
           "source": "hackernews",
           "published_at": "2026-12-22"
         },
         {
-          "title": "Port your codebase to Rust with AI coding agents",
-          "url": "https://github.com/erkamyaman/rust-anything",
+          "title": "Proton Lumo Code and API: Private AI for Coding and Building",
+          "url": "https://proton.me/blog/lumo-code-api",
           "source": "hackernews",
-          "published_at": "2026-12-04"
+          "published_at": "2026-12-11"
+        },
+        {
+          "title": "Ask HN: What is your AI coding setup now?",
+          "url": "https://news.ycombinator.com/item?id=50890166",
+          "source": "hackernews",
+          "published_at": "2026-12-14"
         },
         {
           "title": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
           "url": "https://github.com/Muxlio/muxlio",
           "source": "hackernews",
           "published_at": "2026-12-17"
+        },
+        {
+          "title": "The Superpowers plugin is probably making your AI coding agent worse",
+          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+          "source": "hackernews",
+          "published_at": "2026-12-16"
         }
       ],
-      "researched_at": "2026-12-27T07:18:38.700062Z",
+      "researched_at": "2026-12-28T08:09:47.967983Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -182,16 +182,22 @@
           "published_at": "2026-12-21"
         },
         {
-          "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+          "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
           "source": "hackernews",
-          "published_at": "2026-12-11"
+          "published_at": "2026-12-27"
         },
         {
           "title": "US bill would require identity checks to download certain AI models",
           "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
           "source": "hackernews",
           "published_at": "2026-12-26"
+        },
+        {
+          "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+          "source": "hackernews",
+          "published_at": "2026-12-11"
         },
         {
           "title": "OpenFace – A permanent archive for open-source AI models",
@@ -204,15 +210,9 @@
           "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
           "source": "hackernews",
           "published_at": "2026-12-21"
-        },
-        {
-          "title": "Epic Games prohibits AI models to train on their content",
-          "url": "https://legal.epicgames.com/epicgames/tos/preview",
-          "source": "hackernews",
-          "published_at": "2026-12-21"
         }
       ],
-      "researched_at": "2026-12-27T07:18:44.465221Z",
+      "researched_at": "2026-12-28T08:09:51.586300Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -243,7 +243,7 @@
           "published_at": "2026-12-02"
         }
       ],
-      "researched_at": "2026-12-27T07:18:47.533388Z",
+      "researched_at": "2026-12-28T08:09:54.152240Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -285,7 +285,7 @@
           "published_at": "2026-12-17"
         }
       ],
-      "researched_at": "2026-12-27T07:18:51.158167Z",
+      "researched_at": "2026-12-28T08:10:00.199610Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -358,7 +358,7 @@
           "published_at": "2026-12-13"
         }
       ],
-      "researched_at": "2026-12-27T07:18:57.288020Z",
+      "researched_at": "2026-12-28T08:10:04.486378Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -399,15 +399,9 @@
           "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
           "source": "hackernews",
           "published_at": "2026-12-10"
-        },
-        {
-          "title": "Tiny Hat – Linux distro for retro game development",
-          "url": "https://roboticoverlords.org/tinyhat/",
-          "source": "hackernews",
-          "published_at": "2026-11-27"
         }
       ],
-      "researched_at": "2026-12-27T07:19:00.309622Z",
+      "researched_at": "2026-12-28T08:10:08.566607Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -422,9 +416,9 @@
       "id": "discovery-open-source-ai-washington",
       "title": "Open-source AI Washington",
       "category": "ai",
-      "summary": "1 listing item on hackernews generated 2,735 native interactions. Open-source AI backers are organizing for a Washington fight",
+      "summary": "1 listing item on hackernews generated 2,743 native interactions. Open-source AI backers are organizing for a Washington fight",
       "momentum": "new-this-week",
-      "velocity_score": 1834.69,
+      "velocity_score": 1679.74,
       "source_count": 1,
       "sources": [
         "hackernews"
@@ -437,7 +431,33 @@
           "published_at": null
         }
       ],
-      "researched_at": "2026-12-27T07:19:00.355361Z",
+      "researched_at": "2026-12-28T08:10:08.598644Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-nvidia-ai-chips-use-6-9-euv",
+      "title": "Nvidia AI chips use 6–9 EUV",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 710 native interactions. Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "momentum": "new-this-week",
+      "velocity_score": 753.07,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Nvidia AI chips use 6–9 EUV",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-28T08:10:08.598644Z",
       "coverage": "discovery",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -464,7 +484,7 @@
         }
       ],
       "researched_at": "2026-12-27T07:19:00.355361Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
@@ -677,58 +697,6 @@
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI agents",
       "research_status": {}
-    },
-    {
-      "id": "discovery-openai-halts-ai",
-      "title": "OpenAI halts AI",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 257 native interactions. OpenAI halts AI experiment after agents begin pursuing own goals",
-      "momentum": "new-this-week",
-      "velocity_score": 385.5,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "OpenAI halts AI",
-          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-21T07:18:07.638726Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI agents",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-anthropic-endgame-ai-guardrails-enforced-law",
-      "title": "Anthropic Endgame AI Guardrails Enforced Law",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 715 native interactions. Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "momentum": "new-this-week",
-      "velocity_score": 1072.5,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Anthropic Endgame AI Guardrails Enforced Law",
-          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-21T07:18:07.638726Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
     }
   ],
   "source_status": {
@@ -740,16 +708,15 @@
     "x": "skipped-unconfigured"
   },
   "warnings": [
-    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: Dither).",
+    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: FM Radio Cartridge for Game Boy).",
     "Discovery không có chủ đề vượt ngưỡng.",
     "Giữ chủ đề cũ 4k Windows do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ 5.3 Berlin Wall 3D 1984 do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ Anthropic Endgame AI Guardrails Enforced Law do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Cloudflare Responsible AI LLMs do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Firecracker GVisor AI Agent Sandboxes do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Frontier AI 11 months do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Jensen Huang Nvidia AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Mistral Discovery Frontier AI do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ OpenAI halts AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Tracking HN AI labs do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Upload LLM do lần chạy này thiếu dữ liệu.",
     "Nguồn suy giảm: grounding=unreachable, reddit=auth-failed."
