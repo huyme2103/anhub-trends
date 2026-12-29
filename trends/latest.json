@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T08:10:08.598644Z",
+  "generated_at": "2026-12-29T08:22:31.427546Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -30,28 +30,28 @@
           "published_at": "2026-12-23"
         },
         {
-          "title": "Brazil's Nubank will provide an MCP server for AI agents",
-          "url": "https://nu-mcp.nubank.com.br/?lang=en",
-          "source": "hackernews",
-          "published_at": "2026-12-15"
-        },
-        {
           "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
           "url": "https://www.air.security/blog-posts/ai-hulud",
           "source": "hackernews",
           "published_at": "2026-12-13"
         },
         {
-          "title": "OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'",
-          "url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
+          "title": "Brazil's Nubank will provide an MCP server for AI agents",
+          "url": "https://nu-mcp.nubank.com.br/?lang=en",
           "source": "hackernews",
-          "published_at": "2026-12-21"
+          "published_at": "2026-12-15"
         },
         {
           "title": "Crowdsourcing AI Agents to Solve P Equals NP",
           "url": "https://pequalnp.com/pnp",
           "source": "hackernews",
           "published_at": "2026-11-29"
+        },
+        {
+          "title": "OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'",
+          "url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
+          "source": "hackernews",
+          "published_at": "2026-12-21"
         },
         {
           "title": "Show HN: I left AI agents running for 15 days to build a video codec",
@@ -66,7 +66,7 @@
           "published_at": "2026-12-12"
         }
       ],
-      "researched_at": "2026-12-28T08:09:37.390416Z",
+      "researched_at": "2026-12-29T08:22:03.336050Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -109,12 +109,6 @@
           "published_at": "2026-12-16"
         },
         {
-          "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
-          "url": "https://ai-arena.dev",
-          "source": "hackernews",
-          "published_at": "2026-12-22"
-        },
-        {
           "title": "Proton Lumo Code and API: Private AI for Coding and Building",
           "url": "https://proton.me/blog/lumo-code-api",
           "source": "hackernews",
@@ -125,6 +119,12 @@
           "url": "https://news.ycombinator.com/item?id=50890166",
           "source": "hackernews",
           "published_at": "2026-12-14"
+        },
+        {
+          "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+          "url": "https://ai-arena.dev",
+          "source": "hackernews",
+          "published_at": "2026-12-22"
         },
         {
           "title": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
@@ -139,7 +139,7 @@
           "published_at": "2026-12-16"
         }
       ],
-      "researched_at": "2026-12-28T08:09:47.967983Z",
+      "researched_at": "2026-12-29T08:22:16.904353Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -212,7 +212,7 @@
           "published_at": "2026-12-21"
         }
       ],
-      "researched_at": "2026-12-28T08:09:51.586300Z",
+      "researched_at": "2026-12-29T08:22:20.496617Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -243,7 +243,7 @@
           "published_at": "2026-12-02"
         }
       ],
-      "researched_at": "2026-12-28T08:09:54.152240Z",
+      "researched_at": "2026-12-29T08:22:22.518630Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -283,9 +283,15 @@
           "url": "https://github.com/unitycatalog/unitycatalog",
           "source": "hackernews",
           "published_at": "2026-12-17"
+        },
+        {
+          "title": "Show HN: At 16 I wrote a game engine in C++ with an editor and its own language",
+          "url": "https://github.com/conquerorsengine/conqueror",
+          "source": "hackernews",
+          "published_at": "2026-12-28"
         }
       ],
-      "researched_at": "2026-12-28T08:10:00.199610Z",
+      "researched_at": "2026-12-29T08:22:24.815787Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -328,12 +334,6 @@
           "published_at": "2026-12-02"
         },
         {
-          "title": "Show HN: A Blender-style 3D editor that runs in the browser",
-          "url": "https://www.3d-editor.com",
-          "source": "hackernews",
-          "published_at": "2026-11-28"
-        },
-        {
           "title": "Kosmic Kidnap – Made in Blender over 4 years",
           "url": "https://b3ta.com/links/1635634",
           "source": "hackernews",
@@ -356,9 +356,15 @@
           "url": "https://github.com/apoorvdarshan/compilm/tree/main/films/four",
           "source": "hackernews",
           "published_at": "2026-12-13"
+        },
+        {
+          "title": "6.3 Astra Recreated the Original Sutro Baths in Blender",
+          "url": "https://twitter.com/sharifshameem/status/2131470229683548483",
+          "source": "hackernews",
+          "published_at": "2026-12-11"
         }
       ],
-      "researched_at": "2026-12-28T08:10:04.486378Z",
+      "researched_at": "2026-12-29T08:22:29.727900Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -401,7 +407,7 @@
           "published_at": "2026-12-10"
         }
       ],
-      "researched_at": "2026-12-28T08:10:08.566607Z",
+      "researched_at": "2026-12-29T08:22:31.395754Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -416,9 +422,9 @@
       "id": "discovery-open-source-ai-washington",
       "title": "Open-source AI Washington",
       "category": "ai",
-      "summary": "1 listing item on hackernews generated 2,743 native interactions. Open-source AI backers are organizing for a Washington fight",
+      "summary": "1 listing item on hackernews generated 2,754 native interactions. Open-source AI backers are organizing for a Washington fight",
       "momentum": "new-this-week",
-      "velocity_score": 1679.74,
+      "velocity_score": 1561.37,
       "source_count": 1,
       "sources": [
         "hackernews"
@@ -431,7 +437,33 @@
           "published_at": null
         }
       ],
-      "researched_at": "2026-12-28T08:10:08.598644Z",
+      "researched_at": "2026-12-29T08:22:31.427546Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-every-rogue-ai",
+      "title": "Every rogue AI",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 437 native interactions. Every \"rogue AI\" incident was prompted to go rogue",
+      "momentum": "new-this-week",
+      "velocity_score": 655.5,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Every rogue AI",
+          "url": "https://emeraldbook.org/news/dec-2526-2/",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-29T08:22:31.427546Z",
       "coverage": "discovery",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -458,7 +490,7 @@
         }
       ],
       "researched_at": "2026-12-28T08:10:08.598644Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
@@ -645,58 +677,6 @@
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
       "research_status": {}
-    },
-    {
-      "id": "discovery-upload-llm",
-      "title": "Upload LLM",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 898 native interactions. Upload your agent logs to accelerate open-source LLM research",
-      "momentum": "new-this-week",
-      "velocity_score": 952.47,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Upload LLM",
-          "url": "https://commontraces.org/",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-22T07:35:39.689548Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI agents",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-4k-windows",
-      "title": "4k Windows",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 392 native interactions. 4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "momentum": "new-this-week",
-      "velocity_score": 415.78,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "4k Windows",
-          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-22T07:35:39.689548Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI agents",
-      "research_status": {}
     }
   ],
   "source_status": {
@@ -708,17 +688,15 @@
     "x": "skipped-unconfigured"
   },
   "warnings": [
-    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: FM Radio Cartridge for Game Boy).",
     "Discovery không có chủ đề vượt ngưỡng.",
-    "Giữ chủ đề cũ 4k Windows do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ 5.3 Berlin Wall 3D 1984 do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Cloudflare Responsible AI LLMs do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Firecracker GVisor AI Agent Sandboxes do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Frontier AI 11 months do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Jensen Huang Nvidia AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Mistral Discovery Frontier AI do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Nvidia AI chips use 6–9 EUV do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Tracking HN AI labs do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ Upload LLM do lần chạy này thiếu dữ liệu.",
     "Nguồn suy giảm: grounding=unreachable, reddit=auth-failed."
   ],
   "engine": {
