@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T08:22:31.427546Z",
+  "generated_at": "2026-12-30T07:56:13.779697Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -30,6 +30,12 @@
           "published_at": "2026-12-23"
         },
         {
+          "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+          "url": "https://github.com/colombo-77/trapman",
+          "source": "hackernews",
+          "published_at": "2026-12-29"
+        },
+        {
           "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
           "url": "https://www.air.security/blog-posts/ai-hulud",
           "source": "hackernews",
@@ -40,12 +46,6 @@
           "url": "https://nu-mcp.nubank.com.br/?lang=en",
           "source": "hackernews",
           "published_at": "2026-12-15"
-        },
-        {
-          "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-          "url": "https://pequalnp.com/pnp",
-          "source": "hackernews",
-          "published_at": "2026-11-29"
         },
         {
           "title": "OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'",
@@ -66,7 +66,7 @@
           "published_at": "2026-12-12"
         }
       ],
-      "researched_at": "2026-12-29T08:22:03.336050Z",
+      "researched_at": "2026-12-30T07:55:48.066566Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -139,7 +139,7 @@
           "published_at": "2026-12-16"
         }
       ],
-      "researched_at": "2026-12-29T08:22:16.904353Z",
+      "researched_at": "2026-12-30T07:55:58.596735Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -212,7 +212,7 @@
           "published_at": "2026-12-21"
         }
       ],
-      "researched_at": "2026-12-29T08:22:20.496617Z",
+      "researched_at": "2026-12-30T07:56:02.632702Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -243,7 +243,7 @@
           "published_at": "2026-12-02"
         }
       ],
-      "researched_at": "2026-12-29T08:22:22.518630Z",
+      "researched_at": "2026-12-30T07:56:04.685478Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -291,7 +291,7 @@
           "published_at": "2026-12-28"
         }
       ],
-      "researched_at": "2026-12-29T08:22:24.815787Z",
+      "researched_at": "2026-12-30T07:56:07.172954Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -358,13 +358,13 @@
           "published_at": "2026-12-13"
         },
         {
-          "title": "6.3 Astra Recreated the Original Sutro Baths in Blender",
-          "url": "https://twitter.com/sharifshameem/status/2131470229683548483",
+          "title": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
+          "url": "https://github.com/wrong-nebula/forma",
           "source": "hackernews",
-          "published_at": "2026-12-11"
+          "published_at": "2026-12-04"
         }
       ],
-      "researched_at": "2026-12-29T08:22:29.727900Z",
+      "researched_at": "2026-12-30T07:56:11.646932Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -395,6 +395,12 @@
           "published_at": "2026-12-21"
         },
         {
+          "title": "Why is everyone making the same game?",
+          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+          "source": "hackernews",
+          "published_at": "2026-12-29"
+        },
+        {
           "title": "Indie dev quits game development after $11 ChatGPT clone copies work",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
           "source": "hackernews",
@@ -407,7 +413,7 @@
           "published_at": "2026-12-10"
         }
       ],
-      "researched_at": "2026-12-29T08:22:31.395754Z",
+      "researched_at": "2026-12-30T07:56:13.747456Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -422,9 +428,9 @@
       "id": "discovery-open-source-ai-washington",
       "title": "Open-source AI Washington",
       "category": "ai",
-      "summary": "1 listing item on hackernews generated 2,754 native interactions. Open-source AI backers are organizing for a Washington fight",
-      "momentum": "new-this-week",
-      "velocity_score": 1561.37,
+      "summary": "1 listing item on hackernews generated 2,759 native interactions. Open-source AI backers are organizing for a Washington fight",
+      "momentum": "building",
+      "velocity_score": 975.45,
       "source_count": 1,
       "sources": [
         "hackernews"
@@ -437,11 +443,37 @@
           "published_at": null
         }
       ],
-      "researched_at": "2026-12-29T08:22:31.427546Z",
+      "researched_at": "2026-12-30T07:56:13.779697Z",
       "coverage": "discovery",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-japan-engineer-behind-qr-go",
+      "title": "Japan engineer behind QR Go",
+      "category": "game",
+      "summary": "1 listing item on hackernews generated 316 native interactions. Japan engineer behind QR code drew inspiration from Go board games with father",
+      "momentum": "new-this-week",
+      "velocity_score": 335.17,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Japan engineer behind QR Go",
+          "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-30T07:56:13.779697Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "game development",
       "research_status": {}
     },
     {
@@ -464,7 +496,7 @@
         }
       ],
       "researched_at": "2026-12-29T08:22:31.427546Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
@@ -625,58 +657,6 @@
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
       "research_status": {}
-    },
-    {
-      "id": "discovery-mistral-discovery-frontier-ai",
-      "title": "Mistral Discovery Frontier AI",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 1,745 native interactions. Mistral Discovery: Frontier AI in the hands of scientists",
-      "momentum": "new-this-week",
-      "velocity_score": 1850.85,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Mistral Discovery Frontier AI",
-          "url": "https://mistral.ai/news/mistral-discovery/",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-23T07:17:55.824986Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-cloudflare-responsible-ai-llms",
-      "title": "Cloudflare Responsible AI LLMs",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 444 native interactions. Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "momentum": "new-this-week",
-      "velocity_score": 666.0,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Cloudflare Responsible AI LLMs",
-          "url": "https://news.ycombinator.com/item?id=51016411",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-23T07:17:55.824986Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
     }
   ],
   "source_status": {
@@ -690,11 +670,10 @@
   "warnings": [
     "Discovery không có chủ đề vượt ngưỡng.",
     "Giữ chủ đề cũ 5.3 Berlin Wall 3D 1984 do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ Cloudflare Responsible AI LLMs do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Every rogue AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Firecracker GVisor AI Agent Sandboxes do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Frontier AI 11 months do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Jensen Huang Nvidia AI do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ Mistral Discovery Frontier AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Nvidia AI chips use 6–9 EUV do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Tracking HN AI labs do lần chạy này thiếu dữ liệu.",
     "Nguồn suy giảm: grounding=unreachable, reddit=auth-failed."
