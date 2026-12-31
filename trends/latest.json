@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T07:56:13.779697Z",
+  "generated_at": "2026-12-31T07:59:05.512350Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -36,16 +36,16 @@
           "published_at": "2026-12-29"
         },
         {
-          "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-          "url": "https://www.air.security/blog-posts/ai-hulud",
-          "source": "hackernews",
-          "published_at": "2026-12-13"
-        },
-        {
           "title": "Brazil's Nubank will provide an MCP server for AI agents",
           "url": "https://nu-mcp.nubank.com.br/?lang=en",
           "source": "hackernews",
           "published_at": "2026-12-15"
+        },
+        {
+          "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "url": "https://www.air.security/blog-posts/ai-hulud",
+          "source": "hackernews",
+          "published_at": "2026-12-13"
         },
         {
           "title": "OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'",
@@ -66,7 +66,7 @@
           "published_at": "2026-12-12"
         }
       ],
-      "researched_at": "2026-12-30T07:55:48.066566Z",
+      "researched_at": "2026-12-31T07:58:40.005344Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -82,7 +82,7 @@
       "id": "ai-coding",
       "title": "AI Coding",
       "category": "ai",
-      "summary": "Terence Tao warns about AI coding",
+      "summary": "If AI Killed Coding, Why Am I So Busy?",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -90,6 +90,12 @@
         "hackernews"
       ],
       "evidence": [
+        {
+          "title": "If AI Killed Coding, Why Am I So Busy?",
+          "url": "https://cppshane.com/blog/if-ai-killed-coding-why-am-i-so-busy",
+          "source": "hackernews",
+          "published_at": "2026-12-30"
+        },
         {
           "title": "Terence Tao warns about AI coding",
           "url": "https://digg.com/ai/xfwo2pye",
@@ -109,22 +115,16 @@
           "published_at": "2026-12-16"
         },
         {
-          "title": "Proton Lumo Code and API: Private AI for Coding and Building",
-          "url": "https://proton.me/blog/lumo-code-api",
-          "source": "hackernews",
-          "published_at": "2026-12-11"
-        },
-        {
-          "title": "Ask HN: What is your AI coding setup now?",
-          "url": "https://news.ycombinator.com/item?id=50890166",
-          "source": "hackernews",
-          "published_at": "2026-12-14"
-        },
-        {
           "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
           "url": "https://ai-arena.dev",
           "source": "hackernews",
           "published_at": "2026-12-22"
+        },
+        {
+          "title": "Proton Lumo Code and API: Private AI for Coding and Building",
+          "url": "https://proton.me/blog/lumo-code-api",
+          "source": "hackernews",
+          "published_at": "2026-12-11"
         },
         {
           "title": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
@@ -139,7 +139,7 @@
           "published_at": "2026-12-16"
         }
       ],
-      "researched_at": "2026-12-30T07:55:58.596735Z",
+      "researched_at": "2026-12-31T07:58:51.333335Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -212,7 +212,7 @@
           "published_at": "2026-12-21"
         }
       ],
-      "researched_at": "2026-12-30T07:56:02.632702Z",
+      "researched_at": "2026-12-31T07:58:55.521517Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -243,7 +243,7 @@
           "published_at": "2026-12-02"
         }
       ],
-      "researched_at": "2026-12-30T07:56:04.685478Z",
+      "researched_at": "2026-12-31T07:58:57.034658Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -291,7 +291,7 @@
           "published_at": "2026-12-28"
         }
       ],
-      "researched_at": "2026-12-30T07:56:07.172954Z",
+      "researched_at": "2026-12-31T07:58:59.706876Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -364,7 +364,7 @@
           "published_at": "2026-12-04"
         }
       ],
-      "researched_at": "2026-12-30T07:56:11.646932Z",
+      "researched_at": "2026-12-31T07:59:03.967823Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -413,7 +413,7 @@
           "published_at": "2026-12-10"
         }
       ],
-      "researched_at": "2026-12-30T07:56:13.747456Z",
+      "researched_at": "2026-12-31T07:59:05.474638Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -425,12 +425,90 @@
       }
     },
     {
+      "id": "discovery-terminal-graphics-kit",
+      "title": "Terminal Graphics Kit",
+      "category": "blender",
+      "summary": "1 listing item on hackernews generated 254 native interactions. Terminal Graphics Kit",
+      "momentum": "new-this-week",
+      "velocity_score": 269.41,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Terminal Graphics Kit",
+          "url": "https://www.tgk.dev/",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-31T07:59:05.512350Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "3D graphics",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-shrooms-md-recreational-drugs-for-your-agent",
+      "title": "Shrooms.md recreational drugs for your agent",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 675 native interactions. Shrooms.md – recreational drugs for your agent",
+      "momentum": "new-this-week",
+      "velocity_score": 715.95,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Shrooms.md recreational drugs for your agent",
+          "url": "https://github.com/xraymemory/shrooms.md",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-31T07:59:05.512350Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI agents",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-full-disk-access",
+      "title": "Full Disk Access",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 1,881 native interactions. Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "momentum": "new-this-week",
+      "velocity_score": 1410.75,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Full Disk Access",
+          "url": "https://news.ycombinator.com/item?id=51090202",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2026-12-31T07:59:05.512350Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI coding",
+      "research_status": {}
+    },
+    {
       "id": "discovery-open-source-ai-washington",
       "title": "Open-source AI Washington",
       "category": "ai",
-      "summary": "1 listing item on hackernews generated 2,759 native interactions. Open-source AI backers are organizing for a Washington fight",
+      "summary": "1 listing item on hackernews generated 2,761 native interactions. Open-source AI backers are organizing for a Washington fight",
       "momentum": "building",
-      "velocity_score": 975.45,
+      "velocity_score": 920.33,
       "source_count": 1,
       "sources": [
         "hackernews"
@@ -443,7 +521,7 @@
           "published_at": null
         }
       ],
-      "researched_at": "2026-12-30T07:56:13.779697Z",
+      "researched_at": "2026-12-31T07:59:05.512350Z",
       "coverage": "discovery",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -470,7 +548,7 @@
         }
       ],
       "researched_at": "2026-12-30T07:56:13.779697Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "game development",
@@ -605,58 +683,6 @@
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
       "research_status": {}
-    },
-    {
-      "id": "discovery-firecracker-gvisor-ai-agent-sandboxes",
-      "title": "Firecracker GVisor AI Agent Sandboxes",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 233 native interactions. Firecracker vs. GVisor for AI Agent Sandboxes",
-      "momentum": "new-this-week",
-      "velocity_score": 247.13,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Firecracker GVisor AI Agent Sandboxes",
-          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-24T07:28:45.870709Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI agents",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-tracking-hn-ai-labs",
-      "title": "Tracking HN AI labs",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 604 native interactions. Show HN: Tracking HN sentiment on AI labs and their models",
-      "momentum": "new-this-week",
-      "velocity_score": 640.64,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Tracking HN AI labs",
-          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-24T07:28:45.870709Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
     }
   ],
   "source_status": {
@@ -671,11 +697,10 @@
     "Discovery không có chủ đề vượt ngưỡng.",
     "Giữ chủ đề cũ 5.3 Berlin Wall 3D 1984 do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Every rogue AI do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ Firecracker GVisor AI Agent Sandboxes do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Frontier AI 11 months do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Japan engineer behind QR Go do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Jensen Huang Nvidia AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Nvidia AI chips use 6–9 EUV do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ Tracking HN AI labs do lần chạy này thiếu dữ liệu.",
     "Nguồn suy giảm: grounding=unreachable, reddit=auth-failed."
   ],
   "engine": {
