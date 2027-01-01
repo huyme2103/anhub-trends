@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T07:59:05.512350Z",
+  "generated_at": "2027-01-01T08:23:59.337323Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -66,7 +66,7 @@
           "published_at": "2026-12-12"
         }
       ],
-      "researched_at": "2026-12-31T07:58:40.005344Z",
+      "researched_at": "2027-01-01T08:23:32.350397Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -115,31 +115,31 @@
           "published_at": "2026-12-16"
         },
         {
-          "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
-          "url": "https://ai-arena.dev",
-          "source": "hackernews",
-          "published_at": "2026-12-22"
-        },
-        {
           "title": "Proton Lumo Code and API: Private AI for Coding and Building",
           "url": "https://proton.me/blog/lumo-code-api",
           "source": "hackernews",
           "published_at": "2026-12-11"
         },
         {
+          "title": "Ask HN: What is your AI coding setup now?",
+          "url": "https://news.ycombinator.com/item?id=50890166",
+          "source": "hackernews",
+          "published_at": "2026-12-14"
+        },
+        {
+          "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+          "url": "https://ai-arena.dev",
+          "source": "hackernews",
+          "published_at": "2026-12-22"
+        },
+        {
           "title": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
           "url": "https://github.com/Muxlio/muxlio",
           "source": "hackernews",
           "published_at": "2026-12-17"
-        },
-        {
-          "title": "The Superpowers plugin is probably making your AI coding agent worse",
-          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
-          "source": "hackernews",
-          "published_at": "2026-12-16"
         }
       ],
-      "researched_at": "2026-12-31T07:58:51.333335Z",
+      "researched_at": "2027-01-01T08:23:42.754565Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -212,7 +212,7 @@
           "published_at": "2026-12-21"
         }
       ],
-      "researched_at": "2026-12-31T07:58:55.521517Z",
+      "researched_at": "2027-01-01T08:23:48.520897Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -243,7 +243,7 @@
           "published_at": "2026-12-02"
         }
       ],
-      "researched_at": "2026-12-31T07:58:57.034658Z",
+      "researched_at": "2027-01-01T08:23:50.704076Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -291,7 +291,7 @@
           "published_at": "2026-12-28"
         }
       ],
-      "researched_at": "2026-12-31T07:58:59.706876Z",
+      "researched_at": "2027-01-01T08:23:53.133649Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -358,13 +358,13 @@
           "published_at": "2026-12-13"
         },
         {
-          "title": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
-          "url": "https://github.com/wrong-nebula/forma",
+          "title": "6.3 Astra Recreated the Original Sutro Baths in Blender",
+          "url": "https://twitter.com/sharifshameem/status/2131470229683548483",
           "source": "hackernews",
-          "published_at": "2026-12-04"
+          "published_at": "2026-12-11"
         }
       ],
-      "researched_at": "2026-12-31T07:59:03.967823Z",
+      "researched_at": "2027-01-01T08:23:56.391982Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -413,7 +413,7 @@
           "published_at": "2026-12-10"
         }
       ],
-      "researched_at": "2026-12-31T07:59:05.474638Z",
+      "researched_at": "2027-01-01T08:23:59.308036Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -423,6 +423,58 @@
         "hackernews": "ok",
         "reddit": "auth-failed"
       }
+    },
+    {
+      "id": "discovery-open-source-ai-washington",
+      "title": "Open-source AI Washington",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 2,764 native interactions. Open-source AI backers are organizing for a Washington fight",
+      "momentum": "building",
+      "velocity_score": 874.05,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Open-source AI Washington",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2027-01-01T08:23:59.337323Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-honest-ai-audits",
+      "title": "Honest AI audits",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 315 native interactions. Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "momentum": "new-this-week",
+      "velocity_score": 334.11,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Honest AI audits",
+          "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2027-01-01T08:23:59.337323Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
     },
     {
       "id": "discovery-terminal-graphics-kit",
@@ -444,7 +496,7 @@
         }
       ],
       "researched_at": "2026-12-31T07:59:05.512350Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "3D graphics",
@@ -470,7 +522,7 @@
         }
       ],
       "researched_at": "2026-12-31T07:59:05.512350Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI agents",
@@ -496,36 +548,10 @@
         }
       ],
       "researched_at": "2026-12-31T07:59:05.512350Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI coding",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-open-source-ai-washington",
-      "title": "Open-source AI Washington",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 2,761 native interactions. Open-source AI backers are organizing for a Washington fight",
-      "momentum": "building",
-      "velocity_score": 920.33,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Open-source AI Washington",
-          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-31T07:59:05.512350Z",
-      "coverage": "discovery",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
       "research_status": {}
     },
     {
@@ -631,58 +657,6 @@
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
       "research_status": {}
-    },
-    {
-      "id": "discovery-5-3-berlin-wall-3d-1984",
-      "title": "5.3 Berlin Wall 3D 1984",
-      "category": "blender",
-      "summary": "1 listing item on hackernews generated 345 native interactions. Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "momentum": "new-this-week",
-      "velocity_score": 365.93,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "5.3 Berlin Wall 3D 1984",
-          "url": "https://mackgrenfell.com/berlin-wall",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-25T07:42:07.381544Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "3D graphics",
-      "research_status": {}
-    },
-    {
-      "id": "discovery-jensen-huang-nvidia-ai",
-      "title": "Jensen Huang Nvidia AI",
-      "category": "ai",
-      "summary": "1 listing item on hackernews generated 1,892 native interactions. Jensen Huang says Nvidia will now be a frontier AI model company",
-      "momentum": "new-this-week",
-      "velocity_score": 2006.77,
-      "source_count": 1,
-      "sources": [
-        "hackernews"
-      ],
-      "evidence": [
-        {
-          "title": "Jensen Huang Nvidia AI",
-          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-          "source": "discovery",
-          "published_at": null
-        }
-      ],
-      "researched_at": "2026-12-25T07:42:07.381544Z",
-      "coverage": "cached",
-      "origin": "discovery",
-      "attribution": "Last30Days v3.39.0 · keyless sources",
-      "query": "AI",
-      "research_status": {}
     }
   ],
   "source_status": {
@@ -695,12 +669,13 @@
   },
   "warnings": [
     "Discovery không có chủ đề vượt ngưỡng.",
-    "Giữ chủ đề cũ 5.3 Berlin Wall 3D 1984 do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Every rogue AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Frontier AI 11 months do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Full Disk Access do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Japan engineer behind QR Go do lần chạy này thiếu dữ liệu.",
-    "Giữ chủ đề cũ Jensen Huang Nvidia AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Nvidia AI chips use 6–9 EUV do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Shrooms.md recreational drugs for your agent do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Terminal Graphics Kit do lần chạy này thiếu dữ liệu.",
     "Nguồn suy giảm: grounding=unreachable, reddit=auth-failed."
   ],
   "engine": {
