@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T08:23:59.337323Z",
+  "generated_at": "2027-01-02T07:46:49.985824Z",
   "window_days": 30,
   "status": "degraded",
   "last_success_at": "2026-11-15T10:26:04.381613Z",
@@ -66,7 +66,7 @@
           "published_at": "2026-12-12"
         }
       ],
-      "researched_at": "2027-01-01T08:23:32.350397Z",
+      "researched_at": "2027-01-02T07:46:18.152307Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -103,6 +103,12 @@
           "published_at": "2026-12-24"
         },
         {
+          "title": "Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
+          "url": "https://cozec.github.io/silentdiff/",
+          "source": "hackernews",
+          "published_at": "2027-01-01"
+        },
+        {
           "title": "pi_agent_rust – Native AI coding agent CLI written in Rust",
           "url": "https://github.com/Dicklesworthstone/pi_agent_rust",
           "source": "hackernews",
@@ -121,12 +127,6 @@
           "published_at": "2026-12-11"
         },
         {
-          "title": "Ask HN: What is your AI coding setup now?",
-          "url": "https://news.ycombinator.com/item?id=50890166",
-          "source": "hackernews",
-          "published_at": "2026-12-14"
-        },
-        {
           "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
           "url": "https://ai-arena.dev",
           "source": "hackernews",
@@ -139,7 +139,7 @@
           "published_at": "2026-12-17"
         }
       ],
-      "researched_at": "2027-01-01T08:23:42.754565Z",
+      "researched_at": "2027-01-02T07:46:34.625658Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -212,7 +212,7 @@
           "published_at": "2026-12-21"
         }
       ],
-      "researched_at": "2027-01-01T08:23:48.520897Z",
+      "researched_at": "2027-01-02T07:46:39.955980Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -228,7 +228,7 @@
       "id": "mobile-games",
       "title": "Mobile Games",
       "category": "game",
-      "summary": "T-Mobile Sidekick",
+      "summary": "Not a popular opinion I think, but I believe that what we're missing now is mainly regulation. Over the past few months I've gotten PostmarketOS to run on all sorts of unsupported device, just with a few hours of AI. Pretty much all the components are working. Getting Linux supported on a given devi... We already have Linux based mobile operating systems. Phone manufacturers don't want to take the time to support them with their hardware so it becomes a hack job to either get them to run or a n…",
       "momentum": null,
       "velocity_score": null,
       "source_count": 1,
@@ -237,13 +237,55 @@
       ],
       "evidence": [
         {
-          "title": "T-Mobile Sidekick",
-          "url": "https://en.wikipedia.org/wiki/T-Mobile_Sidekick",
+          "title": "The need for at least a third mobile OS option",
+          "url": "https://blog.ovalerio.net/archives/3359",
           "source": "hackernews",
-          "published_at": "2026-12-02"
+          "published_at": "2026-12-05"
+        },
+        {
+          "title": "Mobile spyware used to target 2 Politico journalists",
+          "url": "https://www.politico.eu/article/mobile-spyware-used-to-target-2-politico-journalists/",
+          "source": "hackernews",
+          "published_at": "2026-12-30"
+        },
+        {
+          "title": "Codex adds iOS previews on desktop and mobile",
+          "url": "https://twitter.com/OpenAIDevs/status/2137619257206976604",
+          "source": "hackernews",
+          "published_at": "2026-12-28"
+        },
+        {
+          "title": "Bank of India halts fund transfer, internet and mobile banking",
+          "url": "https://bankofindia.bank.in/",
+          "source": "hackernews",
+          "published_at": "2026-12-25"
+        },
+        {
+          "title": "Show HN: Pam – Native PHP runtime for servers, desktop and mobile apps",
+          "url": "https://github.com/push-in/pam",
+          "source": "hackernews",
+          "published_at": "2026-12-16"
+        },
+        {
+          "title": "The new mobile Chrome update is absolute garbage",
+          "url": "https://www.reddit.com/r/chrome/comments/1uruph1/the_new_mobile_chrome_update_is_absolute_garbage/",
+          "source": "hackernews",
+          "published_at": "2026-12-15"
+        },
+        {
+          "title": "iPhone Emulator – Original iPhone OS 1.0 – 2007.mobile",
+          "url": "https://2007.mobile/",
+          "source": "hackernews",
+          "published_at": "2026-12-12"
+        },
+        {
+          "title": "Discord's Rust client enters Nitro early access on desktop and mobile",
+          "url": "https://www.techpowerup.com/355742/discords-rebuilt-rust-client-enters-nitro-early-access-on-desktop-and-mobile",
+          "source": "hackernews",
+          "published_at": "2026-12-12"
         }
       ],
-      "researched_at": "2027-01-01T08:23:50.704076Z",
+      "researched_at": "2027-01-02T07:46:41.778247Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -291,7 +333,7 @@
           "published_at": "2026-12-28"
         }
       ],
-      "researched_at": "2027-01-01T08:23:53.133649Z",
+      "researched_at": "2027-01-02T07:46:44.246101Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -328,12 +370,6 @@
           "published_at": "2026-12-10"
         },
         {
-          "title": "Show HN: A 3D shower shelf in Three.js without Blender or heavy HDRIs",
-          "url": "https://showerthoughts.dev/writing/3d-shower-shelf-threejs/",
-          "source": "hackernews",
-          "published_at": "2026-12-02"
-        },
-        {
           "title": "Kosmic Kidnap – Made in Blender over 4 years",
           "url": "https://b3ta.com/links/1635634",
           "source": "hackernews",
@@ -358,13 +394,19 @@
           "published_at": "2026-12-13"
         },
         {
+          "title": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
+          "url": "https://github.com/wrong-nebula/forma",
+          "source": "hackernews",
+          "published_at": "2026-12-04"
+        },
+        {
           "title": "6.3 Astra Recreated the Original Sutro Baths in Blender",
           "url": "https://twitter.com/sharifshameem/status/2131470229683548483",
           "source": "hackernews",
           "published_at": "2026-12-11"
         }
       ],
-      "researched_at": "2027-01-01T08:23:56.391982Z",
+      "researched_at": "2027-01-02T07:46:47.860762Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -411,9 +453,15 @@
           "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
           "source": "hackernews",
           "published_at": "2026-12-10"
+        },
+        {
+          "title": "John Romero on Career, Game Development, Business, and Life",
+          "url": "https://www.youtube.com/watch?v=1O7fLqVUtGc",
+          "source": "hackernews",
+          "published_at": "2027-01-01"
         }
       ],
-      "researched_at": "2027-01-01T08:23:59.308036Z",
+      "researched_at": "2027-01-02T07:46:49.947745Z",
       "coverage": "partial",
       "origin": "research",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -425,12 +473,64 @@
       }
     },
     {
+      "id": "discovery-ai-replaces",
+      "title": "AI replaces",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 1,547 native interactions. Ask HN: What career will you switch to when AI replaces developers?",
+      "momentum": "new-this-week",
+      "velocity_score": 1640.84,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "AI replaces",
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2027-01-02T07:46:49.985824Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-ai",
+      "title": "AI",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 918 native interactions. Ask HN: What tools are you using to avoid AI lock in?",
+      "momentum": "new-this-week",
+      "velocity_score": 973.69,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "AI",
+          "url": "https://news.ycombinator.com/item?id=51147014",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2027-01-02T07:46:49.985824Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
+    },
+    {
       "id": "discovery-open-source-ai-washington",
       "title": "Open-source AI Washington",
       "category": "ai",
-      "summary": "1 listing item on hackernews generated 2,764 native interactions. Open-source AI backers are organizing for a Washington fight",
+      "summary": "1 listing item on hackernews generated 2,768 native interactions. Open-source AI backers are organizing for a Washington fight",
       "momentum": "building",
-      "velocity_score": 874.05,
+      "velocity_score": 834.58,
       "source_count": 1,
       "sources": [
         "hackernews"
@@ -443,7 +543,59 @@
           "published_at": null
         }
       ],
-      "researched_at": "2027-01-01T08:23:59.337323Z",
+      "researched_at": "2027-01-02T07:46:49.985824Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-show-hn-ai",
+      "title": "Show HN AI",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 580 native interactions. The frustrations of Show HN in the AI age",
+      "momentum": "new-this-week",
+      "velocity_score": 615.18,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Show HN AI",
+          "url": "https://timjansen.id/p/feed/post/21",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2027-01-02T07:46:49.985824Z",
+      "coverage": "discovery",
+      "origin": "discovery",
+      "attribution": "Last30Days v3.39.0 · keyless sources",
+      "query": "AI",
+      "research_status": {}
+    },
+    {
+      "id": "discovery-detecting-speech-without-ai-18-kib",
+      "title": "Detecting speech without AI 18 KiB",
+      "category": "ai",
+      "summary": "1 listing item on hackernews generated 239 native interactions. Detecting speech without AI in just 18 KiB of C",
+      "momentum": "new-this-week",
+      "velocity_score": 253.5,
+      "source_count": 1,
+      "sources": [
+        "hackernews"
+      ],
+      "evidence": [
+        {
+          "title": "Detecting speech without AI 18 KiB",
+          "url": "https://arxiv.org/abs/2612.49265",
+          "source": "discovery",
+          "published_at": null
+        }
+      ],
+      "researched_at": "2027-01-02T07:46:49.985824Z",
       "coverage": "discovery",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
@@ -470,7 +622,7 @@
         }
       ],
       "researched_at": "2027-01-01T08:23:59.337323Z",
-      "coverage": "discovery",
+      "coverage": "cached",
       "origin": "discovery",
       "attribution": "Last30Days v3.39.0 · keyless sources",
       "query": "AI",
@@ -668,10 +820,12 @@
     "x": "skipped-unconfigured"
   },
   "warnings": [
+    "Discovery không có chủ đề vượt ngưỡng (tín hiệu yếu: StarCraft Ghost Full Game Restored Mostly).",
     "Discovery không có chủ đề vượt ngưỡng.",
     "Giữ chủ đề cũ Every rogue AI do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Frontier AI 11 months do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Full Disk Access do lần chạy này thiếu dữ liệu.",
+    "Giữ chủ đề cũ Honest AI audits do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Japan engineer behind QR Go do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Nvidia AI chips use 6–9 EUV do lần chạy này thiếu dữ liệu.",
     "Giữ chủ đề cũ Shrooms.md recreational drugs for your agent do lần chạy này thiếu dữ liệu.",
